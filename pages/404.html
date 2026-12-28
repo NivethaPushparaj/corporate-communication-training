@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="404 — Lexora">
+<title>404 — Lexora</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+<link rel="stylesheet" href="../assets/css/style.css">
+<link rel="stylesheet" href="../assets/css/rtl.css">
+<link rel="stylesheet" href="../assets/css/darkmode.css">
+<style>
+:root{
+  --lx-bg:#fff;
+  --lx-fg:#0a0a0a;
+  --lx-muted:#666;
+  --lx-line:rgba(0,0,0,.16);
+  --lx-soft:#f1f1f1;
+}
+html[data-theme="dark"]{
+  --lx-bg:#050505;
+  --lx-fg:#fff;
+  --lx-muted:#aaa;
+  --lx-line:rgba(255,255,255,.18);
+  --lx-soft:#111;
+}
+*{box-sizing:border-box}
+html,body{margin:0;min-height:100%;background:var(--lx-bg);color:var(--lx-fg)}
+body{font-family:"DM Sans",sans-serif;overflow-x:hidden}
+.lx-page{
+  min-height:100vh;
+  position:relative;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  padding:clamp(88px,10vh,120px) clamp(18px,5vw,72px) 48px;
+  background:
+    radial-gradient(circle at 50% 45%,rgba(127,127,127,.08),transparent 32%),
+    var(--lx-bg);
+  isolation:isolate;
+}
+.lx-page::before{
+  content:"";
+  position:absolute;inset:0;pointer-events:none;opacity:.22;
+  background-image:radial-gradient(currentColor .55px,transparent .55px);
+  background-size:18px 18px;color:var(--lx-fg);
+  mask-image:linear-gradient(to bottom,transparent,black 25%,black 75%,transparent);
+}
+.lx-controls{
+  position:fixed;top:20px;right:24px;z-index:50;
+  display:flex;gap:8px;
+}
+.lx-control{
+  width:44px;height:44px;border:1px solid var(--lx-line);
+  background:var(--lx-bg);color:var(--lx-fg);display:grid;place-items:center;
+  cursor:pointer;border-radius:50%;font-size:16px;
+  transition:transform .25s ease,background .25s ease,color .25s ease;
+  box-shadow:0 10px 30px rgba(0,0,0,.08);
+}
+.lx-control:hover{transform:translateY(-3px) rotate(-4deg)}
+.lx-control:focus-visible{outline:2px solid var(--lx-fg);outline-offset:3px}
+.lx-content{
+  width:min(1120px,100%);display:grid;grid-template-columns:1fr 1fr;
+  align-items:center;gap:clamp(35px,7vw,100px);position:relative;z-index:2;
+}
+.lx-copy{position:relative}
+.lx-kicker{
+  display:inline-flex;align-items:center;gap:10px;font-size:14px;font-weight:800;
+  letter-spacing:.16em;text-transform:uppercase;margin:0 0 18px;
+}
+.lx-kicker::before{content:"";width:34px;height:1px;background:currentColor}
+.lx-title{
+  font-family:"Manrope",sans-serif;font-size:clamp(64px,10vw,150px);
+  line-height:.82;letter-spacing:-.075em;margin:0;
+}
+.lx-title span{display:block}
+.lx-title .muted{color:var(--lx-muted)}
+.lx-text{
+  max-width:570px;margin:30px 0 0;font-size:17px;line-height:1.7;
+  color:var(--lx-muted);font-weight:600;
+}
+.lx-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px}
+.lx-btn{
+  display:inline-flex;align-items:center;gap:10px;min-height:50px;padding:0 20px;
+  border:1px solid var(--lx-fg);background:var(--lx-fg);color:var(--lx-bg);
+  text-decoration:none;font-size:14px;font-weight:800;letter-spacing:.02em;
+  transition:transform .25s ease,background .25s ease,color .25s ease;
+}
+.lx-btn:hover{transform:translateY(-3px)}
+.lx-btn.alt{background:transparent;color:var(--lx-fg)}
+.lx-art{min-height:470px;position:relative;display:grid;place-items:center}
+.lx-orbit{
+  width:min(430px,78vw);aspect-ratio:1;border:1px solid var(--lx-line);
+  border-radius:50%;position:relative;animation:lx-spin 20s linear infinite;
+}
+.lx-orbit::before,.lx-orbit::after{
+  content:"";position:absolute;border:1px solid var(--lx-line);border-radius:50%;
+}
+.lx-orbit::before{inset:12%;animation:lx-spin-rev 12s linear infinite}
+.lx-orbit::after{inset:28%;border-style:dashed;animation:lx-spin 9s linear infinite}
+.lx-orb{
+  position:absolute;width:16px;height:16px;background:var(--lx-fg);border-radius:50%;
+  top:8%;left:50%;transform:translateX(-50%);box-shadow:0 0 0 8px var(--lx-bg);
+}
+.lx-center{
+  width:145px;height:145px;border:2px solid var(--lx-fg);border-radius:50%;
+  display:grid;place-items:center;background:var(--lx-bg);position:absolute;inset:0;margin:auto;
+  animation:lx-breathe 3.2s ease-in-out infinite;
+}
+.lx-center i{font-size:52px}
+.lx-floating{
+  position:absolute;border:1px solid var(--lx-line);background:var(--lx-bg);
+  width:72px;height:72px;display:grid;place-items:center;font-size:24px;
+  animation:lx-float 4s ease-in-out infinite;
+}
+.lx-floating.one{left:4%;top:18%;animation-delay:-1s}
+.lx-floating.two{right:3%;bottom:16%;animation-delay:-2.3s}
+.lx-number{
+  position:absolute;right:0;top:0;font-family:"Manrope";font-size:14px;
+  letter-spacing:.15em;color:var(--lx-muted)
+}
+.lx-progress{
+  position:absolute;left:0;bottom:22px;width:min(1120px,100%);height:1px;background:var(--lx-line)
+}
+.lx-progress span{display:block;width:34%;height:100%;background:var(--lx-fg);animation:lx-progress 4s ease-in-out infinite}
+@keyframes lx-spin{to{transform:rotate(360deg)}}
+@keyframes lx-spin-rev{to{transform:rotate(-360deg)}}
+@keyframes lx-breathe{0%,100%{transform:scale(1)}50%{transform:scale(1.06)}}
+@keyframes lx-float{0%,100%{transform:translateY(0) rotate(0)}50%{transform:translateY(-14px) rotate(5deg)}}
+@keyframes lx-progress{0%{transform:scaleX(.15);transform-origin:left}50%{transform:scaleX(1)}100%{transform:scaleX(.15);transform-origin:right}}
+.lx-coming .lx-title{font-size:clamp(52px,8vw,112px)}
+.lx-coming .lx-orbit{border-radius:30%;animation:lx-drift 12s ease-in-out infinite}
+.lx-coming .lx-orbit::before{border-radius:25%}
+.lx-coming .lx-orbit::after{border-radius:20%}
+.lx-coming .lx-center{border-radius:24px;width:170px;height:170px}
+.lx-coming .lx-center i{animation:lx-tick 1.8s ease-in-out infinite}
+.lx-letters{position:absolute;inset:auto 0 7%;text-align:center;font-size:12px;letter-spacing:.22em;font-weight:800;color:var(--lx-muted)}
+@keyframes lx-drift{0%,100%{transform:rotate(-4deg) scale(1)}50%{transform:rotate(4deg) scale(1.03)}}
+@keyframes lx-tick{0%,100%{transform:rotate(0)}50%{transform:rotate(12deg)}}
+@media(max-width:900px){
+  .lx-content{grid-template-columns:1fr;gap:35px}
+  .lx-copy{text-align:center}
+  .lx-kicker{justify-content:center}
+  .lx-kicker::before{display:none}
+  .lx-text{margin-left:auto;margin-right:auto}
+  .lx-actions{justify-content:center}
+  .lx-art{min-height:390px;order:2}
+  .lx-number{right:10px}
+}
+@media(max-width:600px){
+  .lx-page{padding:86px 18px 60px}
+  .lx-controls{top:14px;right:14px}
+  .lx-control{width:40px;height:40px}
+  .lx-title{font-size:clamp(58px,18vw,92px)}
+  .lx-text{font-size:15px}
+  .lx-art{min-height:320px}
+  .lx-orbit{width:min(300px,78vw)}
+  .lx-center{width:110px;height:110px}
+  .lx-center i{font-size:38px}
+  .lx-floating{width:54px;height:54px;font-size:18px}
+  .lx-floating.one{left:0}
+  .lx-floating.two{right:0}
+}
+@media(prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation-duration:.001ms!important;animation-iteration-count:1!important;scroll-behavior:auto!important}
+}
+html[dir="rtl"] .lx-controls{right:auto;left:24px}
+html[dir="rtl"] .lx-copy{text-align:right}
+html[dir="rtl"] .lx-kicker{justify-content:flex-start}
+html[dir="rtl"] .lx-actions{justify-content:flex-start}
+@media(max-width:900px){
+  html[dir="rtl"] .lx-copy{text-align:center}
+  html[dir="rtl"] .lx-kicker{justify-content:center}
+  html[dir="rtl"] .lx-actions{justify-content:center}
+}
+@media(max-width:600px){
+  html[dir="rtl"] .lx-controls{left:14px;right:auto}
+}
+</style>
+  <link rel="icon" type="image/svg+xml" href="../assets/images/lexora-favicon.svg">
+</head>
+<body>
+<div class="lx-controls" aria-label="Display controls">
+  <button class="lx-control" id="rtlToggle" type="button" aria-label="Toggle RTL direction" title="RTL"><i class="fa-solid fa-right-left"></i></button>
+  <button class="lx-control" id="themeToggle" type="button" aria-label="Toggle light and dark mode" title="Light / Dark"><i class="fa-solid fa-sun"></i></button>
+</div>
+<main class="lx-page lx-404">
+  <div class="lx-content">
+    <section class="lx-copy" aria-labelledby="page-title">
+      <div class="lx-number">404 / LOST SIGNAL</div>
+      <p class="lx-kicker">PAGE NOT FOUND</p>
+      <h1 class="lx-title" id="page-title"><span>Lost.</span><span class="muted">Found.</span></h1>
+      <p class="lx-text">This page wandered off the map. The good news: Lexora is still here, ready to take you somewhere useful.</p>
+      <div class="lx-actions">
+        <a class="lx-btn" href="index.html">Back to Home <i class="fa-solid fa-arrow-right"></i></a>
+        <a class="lx-btn alt" href="contact.html">Contact Lexora <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+      </div>
+    </section>
+    <aside class="lx-art" aria-hidden="true">
+      <div class="lx-orbit">
+        <span class="lx-orb"></span>
+        <div class="lx-center"><i class="fa-solid fa-compass"></i></div>
+      </div>
+      <div class="lx-floating one"><i class="fa-solid fa-star"></i></div>
+      <div class="lx-floating two"><i class="fa-solid fa-arrow-down"></i></div>
+      <div class="lx-letters">LEXORA · LANGUAGE · LEADERSHIP · IMPACT</div>
+    </aside>
+  </div>
+  <div class="lx-progress" aria-hidden="true"><span></span></div>
+</main>
+<script src="../assets/js/index.js"></script>
+<script>
+(function(){
+  const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if(reduce) return;
+  document.querySelectorAll('.lx-copy,.lx-art').forEach((el,i)=>{
+    el.animate(
+      [{opacity:0,transform:i?'translateY(30px) scale(.97)':'translateY(22px)'},{opacity:1,transform:'translateY(0) scale(1)'}],
+      {duration:850,delay:120+i*140,easing:'cubic-bezier(.16,1,.3,1)',fill:'both'}
+    );
+  });
+})();
+</script>
+</body>
+</html>

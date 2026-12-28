@@ -1,0 +1,99 @@
+﻿<!DOCTYPE html><html lang="en" dir="ltr"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><meta name="description" content="Create an account — Lexora"><title>Sign up — Lexora</title><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;600;700&family=Manrope:wght@600;800&display=swap" rel="stylesheet"><link rel="stylesheet" href="../assets/css/style.css"><link rel="stylesheet" href="../assets/css/rtl.css"><link rel="stylesheet" href="../assets/css/darkmode.css">
+  <link rel="icon" type="image/svg+xml" href="../assets/images/lexora-favicon.svg">
+</head><body>
+<div class="auth-page">
+
+  <header class="auth-topbar">
+    <a class="brand" href="index.html" aria-label="Lexora home">
+      <span class="brand-mark" aria-hidden="true"><i class="fa-solid fa-compass-drafting"></i></span>
+      <span class="brand-name">Lexora</span>
+    </a>
+    <div class="auth-controls">
+      <button class="auth-icon-btn" id="rtlToggle" type="button" aria-label="Toggle RTL direction" title="Toggle RTL"><i class="fa-solid fa-right-left" aria-hidden="true"></i></button>
+      <button class="auth-icon-btn" id="themeToggle" type="button" aria-label="Toggle light and dark mode" title="Toggle dark mode"><i class="fa-solid fa-moon" aria-hidden="true"></i></button>
+    <a class="auth-account-link" href="login.html"><i class="fa-solid fa-arrow-right-to-bracket" aria-hidden="true"></i>Log in</a></div>
+  </header>
+
+  <div class="auth-body">
+
+    <section class="auth-panel">
+      <p class="auth-panel-top">LEXORA · LEARNING THAT MOVES YOU</p>
+      <figure class="auth-panel-image"><img src="../assets/images/workers-giving-ideas-new-project.jpg" alt="Colleagues collaborating around a table" loading="lazy"></figure>
+      <div class="auth-panel-statement">
+        <h2>Give good ideas the language to travel.</h2>
+        <p>Start building confident communicators with practical training made for the way your team works.</p>
+      </div>
+      <div class="auth-panel-foot">
+        <div><strong>01</strong>Made for real work</div>
+        <div><strong>02</strong>Built around your team</div>
+      </div>
+    </section>
+
+    <section class="auth-form-side">
+      <div class="auth-form-wrap">
+        <p class="auth-kicker">START SOMETHING GOOD</p><h1>Create your account<span class="auth-title-dot">.</span></h1>
+        <p class="auth-form-sub">Already on Lexora? <a href="login.html">Log in</a></p>
+
+        <form class="auth-form" id="signupForm">
+          <div class="auth-name-row">
+            <div class="auth-field">
+              <label for="firstName">First name</label>
+              <input id="firstName" name="firstName" type="text" placeholder="Jordan" required minlength="2" autocomplete="given-name">
+            </div>
+            <div class="auth-field">
+              <label for="lastName">Last name</label>
+              <input id="lastName" name="lastName" type="text" placeholder="Rivera" required minlength="2" autocomplete="family-name">
+            </div>
+          </div>
+
+          <div class="auth-field">
+            <label for="signupEmail">Work email</label>
+            <input id="signupEmail" name="email" type="email" placeholder="you@company.com" required autocomplete="email">
+          </div>
+
+          <div class="auth-field">
+            <label for="companyName">Company</label>
+            <input id="companyName" name="company" type="text" placeholder="Company name" required minlength="2" autocomplete="organization">
+          </div>
+
+          <div class="auth-field">
+            <label for="signupPassword">Password</label>
+            <div class="auth-input-wrap">
+              <input id="signupPassword" name="password" type="password" placeholder="Create a password" required autocomplete="new-password" minlength="8" pattern="(?=.*[A-Za-z])(?=.*[0-9]).{8,}" title="Use at least 8 characters, including a letter and a number.">
+              <button type="button" class="auth-eye" aria-label="Show password"><i class="fa-solid fa-eye"></i></button>
+            </div>
+          </div>
+
+          <div class="auth-field">
+            <label for="confirmPassword">Confirm password</label>
+            <div class="auth-input-wrap">
+              <input id="confirmPassword" name="confirmPassword" type="password" placeholder="Re-enter your password" required autocomplete="new-password" minlength="8">
+              <button type="button" class="auth-eye" aria-label="Show password"><i class="fa-solid fa-eye"></i></button>
+            </div>
+            <p class="auth-hint" id="confirmHint"></p>
+          </div>
+
+          <label class="auth-terms">
+            <input type="checkbox" required>
+            <span>I agree to the <a href="404.html">Terms of Service</a> and <a href="404.html">Privacy Policy</a></span>
+          </label>
+
+          <button type="submit" class="auth-submit">Create account <i class="fa-solid fa-arrow-right"></i></button>
+        </form>
+
+        <div class="auth-divider">OR CONTINUE WITH</div>
+        <button type="button" class="auth-social"><i class="fa-brands fa-google"></i> Continue with Google</button>
+      </div>
+    </section>
+
+  </div>
+</div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/js/all.min.js"></script>
+<script src="../assets/js/index.js"></script>
+</body></html>
+
+
+
+
+

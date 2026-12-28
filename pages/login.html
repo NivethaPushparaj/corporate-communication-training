@@ -1,0 +1,74 @@
+﻿<!DOCTYPE html><html lang="en" dir="ltr"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><meta name="description" content="Login — Lexora"><title>Login — Lexora</title><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;600;700&family=Manrope:wght@600;800&display=swap" rel="stylesheet"><link rel="stylesheet" href="../assets/css/style.css"><link rel="stylesheet" href="../assets/css/rtl.css"><link rel="stylesheet" href="../assets/css/darkmode.css">
+  <link rel="icon" type="image/svg+xml" href="../assets/images/lexora-favicon.svg">
+</head><body>
+<div class="auth-page">
+
+  <header class="auth-topbar">
+    <a class="brand" href="index.html" aria-label="Lexora home">
+      <span class="brand-mark" aria-hidden="true"><i class="fa-solid fa-compass-drafting"></i></span>
+      <span class="brand-name">Lexora</span>
+    </a>
+    <div class="auth-controls">
+      <button class="auth-icon-btn" id="rtlToggle" type="button" aria-label="Toggle RTL direction" title="Toggle RTL"><i class="fa-solid fa-right-left" aria-hidden="true"></i></button>
+      <button class="auth-icon-btn" id="themeToggle" type="button" aria-label="Toggle light and dark mode" title="Toggle dark mode"><i class="fa-solid fa-moon" aria-hidden="true"></i></button>
+    <a class="auth-account-link" href="signup.html"><i class="fa-solid fa-user-plus" aria-hidden="true"></i>Create account</a></div>
+  </header>
+
+  <div class="auth-body">
+
+    <section class="auth-panel">
+      <p class="auth-panel-top">LEXORA · LEARNING THAT MOVES YOU</p>
+      <figure class="auth-panel-image"><img src="../assets/images/workers-giving-ideas-new-project.jpg" alt="Colleagues collaborating around a table" loading="lazy"></figure>
+      <div class="auth-panel-statement">
+        <h2>Make every conversation a step forward.</h2>
+        <p>Your learning space for clearer communication, stronger teams, and work that gets heard.</p>
+      </div>
+      <div class="auth-panel-foot">
+        <div><strong>01</strong>Made for real work</div>
+        <div><strong>02</strong>Built around your team</div>
+      </div>
+    </section>
+
+    <section class="auth-form-side">
+      <div class="auth-form-wrap">
+        <p class="auth-kicker">YOUR LEARNING SPACE</p><h1>Welcome back<span class="auth-title-dot">.</span></h1>
+        <p class="auth-form-sub">New to Lexora? <a href="signup.html">Create an account</a></p>
+
+        <form class="auth-form" id="loginForm">
+          <div class="auth-field">
+            <label for="loginEmail">Work email</label>
+            <input id="loginEmail" name="email" type="email" placeholder="you@company.com" required autocomplete="email">
+          </div>
+
+          <div class="auth-field">
+            <label for="loginPassword">Password</label>
+            <div class="auth-input-wrap">
+              <input id="loginPassword" name="password" type="password" placeholder="Enter your password" required autocomplete="current-password">
+              <button type="button" class="auth-eye" aria-label="Show password"><i class="fa-solid fa-eye"></i></button>
+            </div>
+          </div>
+
+          <div class="auth-row">
+            <label class="auth-check"><input type="checkbox" name="remember"> Remember me</label>
+            <a href="404.html">Forgot password?</a>
+          </div>
+
+          <button type="submit" class="auth-submit">Log in <i class="fa-solid fa-arrow-right"></i></button>
+        </form>
+
+        <div class="auth-divider">OR CONTINUE WITH</div>
+        <button type="button" class="auth-social"><i class="fa-brands fa-google"></i> Continue with Google</button>
+      </div>
+    </section>
+
+  </div>
+</div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/js/all.min.js"></script>
+<script src="../assets/js/index.js"></script>
+</body></html>
+
+
+
+
+

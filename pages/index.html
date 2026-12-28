@@ -1,0 +1,764 @@
+﻿<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Lexora corporate language and communication training — practical programs, flexible delivery and measurable business outcomes.">
+  <meta name="theme-color" content="#050505">
+  <title>Lexora — Corporate Language & Communication Training</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" crossorigin="anonymous">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/brands.min.css" crossorigin="anonymous">
+  <link rel="stylesheet" href="https://unpkg.com/aos@2.3.4/dist/aos.css">
+
+  <link rel="stylesheet" href="../assets/css/style.css">
+  <link rel="stylesheet" href="../assets/css/rtl.css">
+  <link rel="stylesheet" href="../assets/css/darkmode.css">
+  <link rel="icon" type="image/svg+xml" href="../assets/images/lexora-favicon.svg">
+</head>
+<body class="home-one">
+  <div class="site-progress" aria-hidden="true"><span></span></div>
+
+  <header class="site-header" id="siteHeader">
+    <a class="brand" href="index.html" aria-label="Lexora home">
+      <span class="brand-mark" aria-hidden="true"><i class="fa-solid fa-compass-drafting"></i></span>
+      <span class="brand-name">Lexora</span>
+    </a>
+
+    <nav class="desktop-nav" aria-label="Primary navigation">
+      <div class="nav-item has-dropdown">
+        <button class="nav-link dropdown-trigger" type="button" aria-expanded="false" aria-current="page">Home <i class="fa-solid fa-chevron-down"></i></button>
+        <div class="dropdown-menu">
+          <a href="index.html">Home 1</a>
+          <a href="home-2.html">Home 2</a>
+        </div>
+      </div>
+      <a class="nav-link" href="about-us.html">About Us</a>
+      <a class="nav-link" href="programs.html">Programs</a>
+      <a class="nav-link" href="delivery-modes.html">Delivery Modes</a>
+      <a class="nav-link" href="case-studies.html">Case Studies</a>
+      <a class="nav-link" href="contact.html">Contact</a>
+      <div class="nav-item has-dropdown">
+        <button class="nav-link dropdown-trigger" type="button" aria-expanded="false">Dashboard <i class="fa-solid fa-chevron-down"></i></button>
+        <div class="dropdown-menu dropdown-right">
+          <a href="admin-dashboard.html">Admin Dashboard</a>
+          <a href="user-dashboard.html">User Dashboard</a>
+        </div>
+      </div>
+    </nav>
+
+    <div class="header-tools">
+      <button class="icon-control" id="rtlToggle" type="button" aria-label="Toggle RTL direction" title="RTL"><i class="fa-solid fa-right-left"></i></button>
+      <button class="icon-control" id="themeToggle" type="button" aria-label="Toggle light and dark mode" title="Light / Dark"><i class="fa-solid fa-sun"></i></button>
+      <a class="login-link" href="login.html">Login <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+      <a class="header-cta" href="signup.html">Get started <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+    </div>
+
+    <div class="mobile-actions">
+      <button class="icon-control" id="rtlToggleMobile" type="button" aria-label="Toggle RTL direction"><i class="fa-solid fa-right-left"></i></button>
+      <button class="icon-control" id="themeToggleMobile" type="button" aria-label="Toggle light and dark mode"><i class="fa-solid fa-sun"></i></button>
+      <a class="mobile-login-link" href="login.html">Login</a><button class="menu-toggle" id="menuToggle" type="button" aria-label="Open menu" aria-expanded="false"><i class="fa-solid fa-bars"></i></button>
+    </div>
+  </header>
+
+  <div class="mobile-panel" id="mobilePanel" aria-hidden="true">
+    <div class="mobile-panel-inner">
+      <div class="mobile-nav-group">
+        <button class="mobile-parent" type="button" aria-expanded="false" aria-current="page">Home <i class="fa-solid fa-chevron-down"></i></button>
+        <div class="mobile-submenu">
+          <a href="index.html">Home 1</a>
+          <a href="home-2.html">Home 2</a>
+        </div>
+      </div>
+      <a href="about-us.html">About Us</a>
+      <a href="programs.html">Programs</a>
+      <a href="delivery-modes.html">Delivery Modes</a>
+      <a href="case-studies.html">Case Studies</a>
+      <a href="contact.html">Contact</a>
+      <div class="mobile-nav-group">
+        <button class="mobile-parent" type="button" aria-expanded="false">Dashboard <i class="fa-solid fa-chevron-down"></i></button>
+        <div class="mobile-submenu">
+          <a href="admin-dashboard.html">Admin Dashboard</a>
+          <a href="user-dashboard.html">User Dashboard</a>
+        </div>
+      </div>
+      <a class="mobile-login" href="login.html">Login <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+    </div>
+  </div>
+
+  <main>
+    <!-- 01 HERO - Auto-rotating full-bleed slider -->
+    <section class="hero hero-slider section-dark" id="home" data-section="home">
+      <div class="hero-noise" aria-hidden="true"></div>
+
+      <div class="hero-slider-track" id="heroTrack">
+
+        <article class="hero-slide active" data-slide-index="0">
+          <div class="hero-slide-media"><img src="../assets/images/image-01.jpg" alt="Colleagues collaborating around a table"></div>
+          <div class="hero-slide-scrim" aria-hidden="true"></div>
+          <div class="hero-slide-body">
+            <p class="hero-slide-eyebrow">TEAM COMMUNICATION</p>
+            <h1 class="hero-slide-title"><span>Stronger teams,</span><span>clearer conversations.</span></h1>
+            <p class="hero-slide-desc">Practical communication training that helps teams collaborate clearly, resolve friction faster and work better together.</p>
+            <a class="hero-slide-cta" href="programs.html">Explore Programs<span class="hero-cta-ring" aria-hidden="true"><i class="fa-solid fa-arrow-right"></i></span></a>
+          </div>
+        </article>
+
+        <article class="hero-slide" data-slide-index="1">
+          <div class="hero-slide-media"><img src="../assets/images/image-03.jpg" alt="Team planning strategy around a whiteboard"></div>
+          <div class="hero-slide-scrim" aria-hidden="true"></div>
+          <div class="hero-slide-body">
+            <p class="hero-slide-eyebrow">STRATEGIC WORKSHOPS</p>
+            <h1 class="hero-slide-title"><span>Strategy everyone</span><span>can follow.</span></h1>
+            <p class="hero-slide-desc">Structured workshops that turn scattered ideas into strategies everyone in the room can understand and act on.</p>
+            <a class="hero-slide-cta" href="programs.html">Explore Programs<span class="hero-cta-ring" aria-hidden="true"><i class="fa-solid fa-arrow-right"></i></span></a>
+          </div>
+        </article>
+
+        <article class="hero-slide" data-slide-index="2">
+          <div class="hero-slide-media"><img src="../assets/images/thisisengineering-h6gCRTCxM7o-unsplash.jpg" alt="Presenter giving feedback at a whiteboard"></div>
+          <div class="hero-slide-scrim" aria-hidden="true"></div>
+          <div class="hero-slide-body">
+            <p class="hero-slide-eyebrow">PRESENTATION SKILLS</p>
+            <h1 class="hero-slide-title"><span>Confidence in</span><span>every delivery.</span></h1>
+            <p class="hero-slide-desc">Coaching that builds confident public speakers — clear, persuasive and calm under pressure in any language.</p>
+            <a class="hero-slide-cta" href="programs.html">Explore Programs<span class="hero-cta-ring" aria-hidden="true"><i class="fa-solid fa-arrow-right"></i></span></a>
+          </div>
+        </article>
+
+        <article class="hero-slide" data-slide-index="3">
+          <div class="hero-slide-media"><img src="../assets/images/image-11.jpg" alt="Executives meeting in a boardroom"></div>
+          <div class="hero-slide-scrim" aria-hidden="true"></div>
+          <div class="hero-slide-body">
+            <p class="hero-slide-eyebrow">EXECUTIVE COMMUNICATION</p>
+            <h1 class="hero-slide-title"><span>Boardroom ready,</span><span>every time.</span></h1>
+            <p class="hero-slide-desc">Executive-level language and communication coaching built for client meetings and high-stakes conversations.</p>
+            <a class="hero-slide-cta" href="programs.html">Explore Programs<span class="hero-cta-ring" aria-hidden="true"><i class="fa-solid fa-arrow-right"></i></span></a>
+          </div>
+        </article>
+
+        <article class="hero-slide" data-slide-index="4">
+          <div class="hero-slide-media"><img src="../assets/images/walls-io-qo38NV07jFs-unsplash.jpg" alt="Team members planning together at a whiteboard"></div>
+          <div class="hero-slide-scrim" aria-hidden="true"></div>
+          <div class="hero-slide-body">
+            <p class="hero-slide-eyebrow">COLLABORATIVE LEARNING</p>
+            <h1 class="hero-slide-title"><span>Learn together,</span><span>grow together.</span></h1>
+            <p class="hero-slide-desc">Collaborative sessions where teams practise real scenarios and build lasting communication habits.</p>
+            <a class="hero-slide-cta" href="programs.html">Explore Programs<span class="hero-cta-ring" aria-hidden="true"><i class="fa-solid fa-arrow-right"></i></span></a>
+          </div>
+        </article>
+
+      </div>
+
+      <div class="hero-cards-rail" id="heroCardsRail" aria-label="Choose a hero slide">
+        <button class="hero-card active" data-goto="0" type="button" aria-label="Show slide 1: Team Collaboration">
+          <span class="hero-card-media"><img src="../assets/images/image-02.jpg" alt=""></span>
+          <span class="hero-card-scrim" aria-hidden="true"></span>
+          <span class="hero-card-index">01</span>
+          <span class="hero-card-label">Team Collaboration</span>
+        </button>
+        <button class="hero-card" data-goto="1" type="button" aria-label="Show slide 2: Strategic Meetings">
+          <span class="hero-card-media"><img src="../assets/images/image-05.jpg" alt=""></span>
+          <span class="hero-card-scrim" aria-hidden="true"></span>
+          <span class="hero-card-index">02</span>
+          <span class="hero-card-label">Strategic Meetings</span>
+        </button>
+        <button class="hero-card" data-goto="2" type="button" aria-label="Show slide 3: Confident Presentations">
+          <span class="hero-card-media"><img src="../assets/images/image-06.jpg" alt=""></span>
+          <span class="hero-card-scrim" aria-hidden="true"></span>
+          <span class="hero-card-index">03</span>
+          <span class="hero-card-label">Confident Presentations</span>
+        </button>
+        <button class="hero-card" data-goto="3" type="button" aria-label="Show slide 4: Executive Meetings">
+          <span class="hero-card-media"><img src="../assets/images/image-07.jpg" alt=""></span>
+          <span class="hero-card-scrim" aria-hidden="true"></span>
+          <span class="hero-card-index">04</span>
+          <span class="hero-card-label">Executive Meetings</span>
+        </button>
+        <button class="hero-card" data-goto="4" type="button" aria-label="Show slide 5: Workshop Training">
+          <span class="hero-card-media"><img src="../assets/images/image-09.jpg" alt=""></span>
+          <span class="hero-card-scrim" aria-hidden="true"></span>
+          <span class="hero-card-index">05</span>
+          <span class="hero-card-label">Workshop Training</span>
+        </button>
+      </div>
+
+      <div class="hero-slider-controls">
+        <button class="hero-arrow" id="heroPrev" type="button" aria-label="Previous slide"><i class="fa-solid fa-arrow-left"></i></button>
+        <button class="hero-arrow" id="heroNext" type="button" aria-label="Next slide"><i class="fa-solid fa-arrow-right"></i></button>
+      </div>
+
+      <div class="hero-slider-index" aria-hidden="true"><span id="heroCurrentNum">01</span><i class="hero-index-sep"></i><span id="heroTotalNum">05</span></div>
+
+      <div class="hero-progress" aria-hidden="true"><span id="heroProgressBar"></span></div>
+    </section>
+
+    <!-- 02 WHY LEXORA - Clean Grid Layout -->
+    <section class="why section-light" id="about" data-section="about">
+      <div class="section-index">02 / WHY LEXORA</div>
+      <div class="why-container">
+        <div class="why-content" data-aos="fade-up">
+          <p class="eyebrow">WHY LEXORA</p>
+          <h2 class="section-title">More than training.<br><em>Communication that moves work.</em></h2>
+          <p>Lexora connects language development with the conversations people actually have at work — from client meetings and presentations to leadership moments and everyday collaboration.</p>
+          
+          <div class="why-features">
+            <div class="why-feature">
+              <div class="feature-icon"><i class="fa-solid fa-chalkboard-user"></i></div>
+              <h3>Expert Trainers</h3>
+              <p>Industry-aware instructors with practical experience in corporate communication.</p>
+            </div>
+            <div class="why-feature">
+              <div class="feature-icon"><i class="fa-solid fa-briefcase"></i></div>
+              <h3>Applied Learning</h3>
+              <p>Scenarios built around real professional communication challenges.</p>
+            </div>
+            <div class="why-feature">
+              <div class="feature-icon"><i class="fa-solid fa-chart-line"></i></div>
+              <h3>Measurable Growth</h3>
+              <p>Progress tracked from assessment through completion with clear metrics.</p>
+            </div>
+          </div>
+          
+          <a class="text-cta" href="about-us.html">Discover Lexora <i class="fa-solid fa-arrow-right"></i></a>
+        </div>
+
+        <div class="why-visual" data-aos="fade-left">
+          <div class="why-image">
+            <img src="../assets/images/image-08.jpg" alt="Professional trainer presenting to a team">
+          </div>
+          <div class="why-stats">
+            <div class="why-stat">
+              <strong>15+</strong>
+              <span>Years Experience</span>
+            </div>
+            <div class="why-stat">
+              <strong>98%</strong>
+              <span>Client Satisfaction</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 03 HOW TO GET COMPLETED - Process Steps -->
+    <section class="framework section-dark" id="framework" data-section="framework">
+      <div class="section-index">03 / HOW TO GET COMPLETED</div>
+
+      <div class="framework-container">
+        <div class="framework-head" data-aos="fade-up">
+          <div class="framework-header-content">
+            <p class="eyebrow">YOUR TRAINING JOURNEY</p>
+            <h2 class="section-title">How to get<br><em>completed.</em></h2>
+          </div>
+          <a class="framework-cta-btn text-cta cta-invert" href="contact.html">Book Consultation <i class="fa-solid fa-arrow-right"></i></a>
+        </div>
+
+        <div class="framework-steps">
+          <span class="step-link step-link-a" aria-hidden="true"></span>
+          <span class="step-link step-link-b" aria-hidden="true"></span>
+
+          <ol class="steps-track">
+            <li class="step-card" data-aos="fade-up" data-aos-delay="0">
+              <div class="step-card-main">
+                <span class="step-number">01</span>
+                <h3 class="step-title">Discovery Audit</h3>
+              </div>
+              <div class="step-card-info">
+                <span class="step-duration">1 WEEK</span>
+                <p class="step-text">We start with a deep-dive into your current systems, challenges, and KPIs. Outcome: clarity on what matters most.</p>
+              </div>
+            </li>
+
+            <li class="step-card" data-aos="fade-up" data-aos-delay="150">
+              <div class="step-card-main">
+                <span class="step-number">02</span>
+                <h3 class="step-title">Planning Brief</h3>
+              </div>
+              <div class="step-card-info">
+                <span class="step-duration">1-2 WEEKS</span>
+                <p class="step-text">We design a tailored framework and roadmap. Outcome: a measurable plan aligned with the perfect business goals.</p>
+              </div>
+            </li>
+
+            <li class="step-card" data-aos="fade-up" data-aos-delay="300">
+              <div class="step-card-main">
+                <span class="step-number">03</span>
+                <h3 class="step-title">Execution Track</h3>
+              </div>
+              <div class="step-card-info">
+                <span class="step-duration">3 WEEK</span>
+                <p class="step-text">Modular delivery cycles with clear milestones and check-ins. Outcome: visible progress at every stage of your business.</p>
+              </div>
+            </li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <!-- 04 PROGRAMS - Pinned scroll layout: images gather, move left, content scrolls in on the right -->
+    <section class="programs section-light" id="programs" data-section="programs">
+      <div class="programs-pin">
+        <div class="programs-stage">
+          <div class="section-index">04 / PROGRAMS</div>
+
+          <div class="programs-media">
+          <figure class="program-tile" data-index="0">
+            <img src="../assets/images/image-20.jpg" alt="Professionals working together around a table">
+            <figcaption class="program-tile-num">01</figcaption>
+          </figure>
+          <figure class="program-tile" data-index="1">
+            <img src="../assets/images/image-15.jpg" alt="Trainer leading a presentation skills session">
+            <figcaption class="program-tile-num">02</figcaption>
+          </figure>
+          <figure class="program-tile" data-index="2">
+            <img src="../assets/images/image-16.jpg" alt="Team discussing ideas during a project">
+            <figcaption class="program-tile-num">03</figcaption>
+          </figure>
+          <figure class="program-tile" data-index="3">
+            <img src="../assets/images/image-17.jpg" alt="Business leaders collaborating in a meeting">
+            <figcaption class="program-tile-num">04</figcaption>
+          </figure>
+          </div>
+
+          <div class="programs-copy">
+            <div class="programs-list">
+              <div class="programs-intro">
+                <p class="eyebrow">OUR PROGRAMS</p>
+                <h2 class="section-title">Training shaped around<br><em>real communication needs.</em></h2>
+                <a class="text-cta" href="programs.html">All Programs <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+              </div>
+
+            <article class="program-item" data-index="0">
+              <img class="program-item-img" src="../assets/images/image-13.jpg" alt="Professionals working together around a table" loading="lazy">
+              <div class="program-item-top">
+                <span class="program-item-num">01</span>
+                <span class="program-category">BUSINESS ENGLISH</span>
+              </div>
+              <h3>Speak with professional clarity.</h3>
+              <p>Master meetings, emails, calls and client conversations with precision and confidence.</p>
+              <a class="program-link" href="programs.html">Explore Program <i class="fa-solid fa-arrow-right"></i></a>
+            </article>
+            <article class="program-item" data-index="1">
+              <img class="program-item-img" src="../assets/images/pexels-yankrukov-7794078.jpg" alt="Trainer leading a presentation skills session" loading="lazy">
+              <div class="program-item-top">
+                <span class="program-item-num">02</span>
+                <span class="program-category">PRESENTATION SKILLS</span>
+              </div>
+              <h3>Present ideas with confidence.</h3>
+              <p>Structure compelling narratives and command attention in high-stakes presentations.</p>
+              <a class="program-link" href="programs.html">Explore Program <i class="fa-solid fa-arrow-right"></i></a>
+            </article>
+            <article class="program-item" data-index="2">
+              <img class="program-item-img" src="../assets/images/workers-giving-ideas-new-project.jpg" alt="Team discussing ideas during a project" loading="lazy">
+              <div class="program-item-top">
+                <span class="program-item-num">03</span>
+                <span class="program-category">WORKPLACE COMMUNICATION</span>
+              </div>
+              <h3>Turn everyday talk into momentum.</h3>
+              <p>Build practical habits for collaboration, feedback and productive teamwork.</p>
+              <a class="program-link" href="programs.html">Explore Program <i class="fa-solid fa-arrow-right"></i></a>
+            </article>
+            <article class="program-item" data-index="3">
+              <img class="program-item-img" src="../assets/images/image-04.jpg" alt="Business leaders collaborating in a meeting" loading="lazy">
+              <div class="program-item-top">
+                <span class="program-item-num">04</span>
+                <span class="program-category">LEADERSHIP COMMUNICATION</span>
+              </div>
+              <h3>Lead conversations that matter.</h3>
+              <p>Develop executive presence and influence for decision-making and change management.</p>
+              <a class="program-link" href="programs.html">Explore Program <i class="fa-solid fa-arrow-right"></i></a>
+            </article>
+            </div>
+          </div>
+
+          <div class="programs-progress" aria-hidden="true"><span></span></div>
+        </div>
+      </div>
+    </section>
+
+        <!-- 05 COMMUNICATION IN ACTION -->
+    <section class="communication-action section-light" id="outcomes" data-section="outcomes">
+      <div class="communication-action__container">
+        <header class="communication-action__header" data-aos="fade-up">
+          <div class="communication-action__eyebrow">
+            <span class="communication-action__number">05</span>
+            <span>COMMUNICATION IN ACTION</span>
+          </div>
+          <h2 class="section-title">Skills that make<br><em>every interaction count.</em></h2>
+          <p class="communication-action__intro">
+            Build the confidence to present ideas, collaborate across teams, and communicate
+            with purpose in every professional setting.
+          </p>
+        </header>
+
+        <article class="communication-action__feature" data-aos="fade-up" data-aos-delay="100">
+          <img src="../assets/images/pexels-rdne-7889242.jpg" alt="Professionals learning together during a corporate workshop">
+          <div class="communication-action__feature-shade" aria-hidden="true"></div>
+          <div class="communication-action__feature-copy">
+            <span class="communication-action__mini-label">PRACTICE THAT TRANSFERS TO WORK</span>
+            <h3>Turn knowledge into confident action.</h3>
+            <p>Move beyond theory with guided feedback and workplace scenarios that help people communicate naturally.</p>
+            <a href="programs.html" class="communication-action__text-link">
+              Discover our approach <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+            </a>
+          </div>
+          <span class="communication-action__image-caption">REAL-WORLD LEARNING</span>
+        </article>
+
+        <div class="communication-action__pillars" aria-label="Communication outcomes">
+          <article class="communication-action__pillar" data-aos="fade-up" data-aos-delay="0">
+            <div class="communication-action__pillar-top">
+              <span class="communication-action__pillar-icon" aria-hidden="true"><i class="fa-solid fa-comments"></i></span>
+              <span class="communication-action__mini-label">01 / CLARITY</span>
+            </div>
+            <h3>Say what matters.</h3>
+            <p>Structure ideas clearly and make every message easier to understand.</p>
+            <span class="communication-action__pillar-mark" aria-hidden="true">01</span>
+          </article>
+          <article class="communication-action__pillar" data-aos="fade-up" data-aos-delay="100">
+            <div class="communication-action__pillar-top">
+              <span class="communication-action__pillar-icon" aria-hidden="true"><i class="fa-solid fa-people-group"></i></span>
+              <span class="communication-action__mini-label">02 / COLLABORATION</span>
+            </div>
+            <h3>Connect teams.</h3>
+            <p>Build stronger conversations that encourage trust and shared progress.</p>
+            <span class="communication-action__pillar-mark" aria-hidden="true">02</span>
+          </article>
+          <article class="communication-action__pillar" data-aos="fade-up" data-aos-delay="200">
+            <div class="communication-action__pillar-top">
+              <span class="communication-action__pillar-icon" aria-hidden="true"><i class="fa-solid fa-chart-line"></i></span>
+              <span class="communication-action__mini-label">03 / IMPACT</span>
+            </div>
+            <h3>Lead with purpose.</h3>
+            <p>Present ideas with confidence and turn conversations into outcomes.</p>
+            <span class="communication-action__pillar-mark" aria-hidden="true">03</span>
+          </article>
+        </div>
+
+        <footer class="communication-action__footer" data-aos="fade-up">
+          <p>Better communication is not just a skill. It is a workplace advantage.</p>
+          <a href="contact.html" class="btn btn-dark">Talk to our team <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></a>
+        </footer>
+      </div>
+    </section>
+
+
+    <!-- 06 DELIVERY MODES - Pinned scroll story: the wheel turns Online -> On-site -> Hybrid while the right side swaps image + content -->
+    <section class="delivery section-dark" id="delivery" data-section="delivery">
+      <div class="delivery-pin">
+        <div class="delivery-stage">
+          <div class="section-index">06 / DELIVERY MODES</div>
+          <div class="delivery-container">
+            <div class="delivery-copy">
+              <div class="delivery-head">
+                <p class="eyebrow">FLEXIBLE DELIVERY</p>
+                <h2 class="section-title">Choose how your<br><em>teams learn best.</em></h2>
+                <p>Bring Lexora into the rhythm of your organisation with formats designed for access, focus and real human interaction.</p>
+              </div>
+
+              <div class="delivery-wheel-wrap">
+                <div class="delivery-pie" role="tablist" aria-label="Delivery formats">
+                  <svg class="pie-ring" viewBox="0 0 100 100" aria-hidden="true" focusable="false">
+                    <circle class="pie-ring-track" cx="50" cy="50" r="49.4" pathLength="100"></circle>
+                    <circle class="pie-ring-fill" cx="50" cy="50" r="49.4" pathLength="100"></circle>
+                  </svg>
+                  <div class="pie-wheel" id="pieWheel">
+                    <button type="button" class="pie-slice pie-slice-online active" data-delivery="online" role="tab" aria-selected="true" aria-controls="deliveryPanelOnline" aria-label="Online">
+                      <span class="pie-slice-label"><i class="fa-solid fa-laptop"></i><b>Online</b></span>
+                    </button>
+                    <button type="button" class="pie-slice pie-slice-onsite" data-delivery="onsite" role="tab" aria-selected="false" aria-controls="deliveryPanelOnsite" aria-label="On-site">
+                      <span class="pie-slice-label"><i class="fa-solid fa-building"></i><b>On-site</b></span>
+                    </button>
+                    <button type="button" class="pie-slice pie-slice-hybrid" data-delivery="hybrid" role="tab" aria-selected="false" aria-controls="deliveryPanelHybrid" aria-label="Hybrid">
+                      <span class="pie-slice-label"><i class="fa-solid fa-globe"></i><b>Hybrid</b></span>
+                    </button>
+                    <svg class="pie-dividers" viewBox="0 0 100 100" aria-hidden="true" focusable="false">
+                      <line x1="50" y1="50" x2="50" y2="0"></line>
+                      <line x1="50" y1="50" x2="93.3" y2="75"></line>
+                      <line x1="50" y1="50" x2="6.7" y2="75"></line>
+                    </svg>
+                  </div>
+                  <div class="pie-center"><i class="fa-solid fa-compass"></i></div>
+                </div>
+                <div class="delivery-progress">
+                  <span class="delivery-count" dir="ltr"><b id="deliveryStep">01</b> / 03</span>
+                  <p class="pie-hint" id="pieHint">Select a slice to preview the format.</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="delivery-visual" id="deliveryVisual">
+              <article class="delivery-panel active" id="deliveryPanelOnline" data-delivery="online" role="tabpanel">
+                <img src="../assets/images/image-18.jpg" alt="Virtual corporate training session">
+                <div class="delivery-caption">
+                  <span class="delivery-kicker" style="--i:0"><b>01</b>ONLINE</span>
+                  <strong style="--i:1">Learning that travels with your team.</strong>
+                  <p style="--i:2">Live, instructor-led sessions reach every location and time zone, with practice tasks that keep momentum between classes.</p>
+                  <ul class="delivery-tags" style="--i:3">
+                    <li>Live virtual classes</li><li>Any time zone</li><li>Session recordings</li>
+                  </ul>
+                </div>
+              </article>
+              <article class="delivery-panel" id="deliveryPanelOnsite" data-delivery="onsite" role="tabpanel" aria-hidden="true">
+                <img src="../assets/images/image-19.jpg" alt="Corporate training session held in a workplace">
+                <div class="delivery-caption">
+                  <span class="delivery-kicker" style="--i:0"><b>02</b>ON-SITE</span>
+                  <strong style="--i:1">Focused sessions inside your workplace.</strong>
+                  <p style="--i:2">Facilitators join your team in person and shape every exercise around your real meetings, clients and daily workflow.</p>
+                  <ul class="delivery-tags" style="--i:3">
+                    <li>In-person coaching</li><li>Your own workplace</li><li>Role-play practice</li>
+                  </ul>
+                </div>
+              </article>
+              <article class="delivery-panel" id="deliveryPanelHybrid" data-delivery="hybrid" role="tabpanel" aria-hidden="true">
+                <img src="../assets/images/vitaly-gariev-ddW9WMz77F0-unsplash.jpg" alt="Team combining in-person and online learning">
+                <div class="delivery-caption">
+                  <span class="delivery-kicker" style="--i:0"><b>03</b>HYBRID</span>
+                  <strong style="--i:1">The balance of digital reach and human presence.</strong>
+                  <p style="--i:2">Blend on-site workshops with online follow-ups, so shared learning stays consistent across offices and remote colleagues.</p>
+                  <ul class="delivery-tags" style="--i:3">
+                    <li>Blended learning path</li><li>Remote + on-site</li><li>One shared rhythm</li>
+                  </ul>
+                </div>
+              </article>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 07 CASE STUDIES - Three client stories -->
+    <section class="cases section-dark" id="cases" data-section="cases">
+      <div class="section-index">07 / CASE STUDIES</div>
+      <div class="cases-container">
+        <header class="cases-head" data-aos="fade-up">
+          <p class="eyebrow">REAL TEAMS. REAL PROGRESS.</p>
+          <h2 class="section-title">Stories that<br><em>speak for themselves.</em></h2>
+          <a class="text-cta cta-invert" href="case-studies.html">View Case Studies <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+        </header>
+
+        <div class="case-gallery" aria-label="Client case studies">
+          <article class="case-card" data-aos="fade-up" data-aos-delay="0">
+            <div class="case-card-image"><img src="../assets/images/image-24.jpg" alt="Technology team taking part in a communication workshop"><span>01 / CLIENT STORY</span></div>
+            <div class="case-card-copy">
+              <p class="case-card-industry">TECHNOLOGY TEAM</p>
+              <h3>From scattered conversations to confident client communication.</h3>
+              <p class="case-card-summary">A targeted business English programme helped a growing team bring greater clarity to meetings, client updates and cross-functional collaboration.</p>
+              <div class="case-card-result"><strong>+32%</strong><span>communication confidence</span></div>
+            </div>
+          </article>
+          <article class="case-card" data-aos="fade-up" data-aos-delay="120">
+            <div class="case-card-image"><img src="../assets/images/img5.jpg" alt="Leadership team practising a presentation"><span>02 / CLIENT STORY</span></div>
+            <div class="case-card-copy">
+              <p class="case-card-industry">LEADERSHIP TEAM</p>
+              <h3>Presentations that turn expertise into influence.</h3>
+              <p class="case-card-summary">Presentation coaching gave subject-matter experts a stronger structure, clearer storytelling and more confidence with senior stakeholders.</p>
+              <div class="case-card-result"><strong>+41%</strong><span>presentation confidence</span></div>
+            </div>
+          </article>
+          <article class="case-card" data-aos="fade-up" data-aos-delay="240">
+            <div class="case-card-image"><img src="../assets/images/image-14.jpg" alt="Distributed team collaborating during a learning session"><span>03 / CLIENT STORY</span></div>
+            <div class="case-card-copy">
+              <p class="case-card-industry">GLOBAL OPERATIONS</p>
+              <h3>A shared communication rhythm across teams.</h3>
+              <p class="case-card-summary">A blended programme aligned distributed employees around practical workplace language and consistent communication habits.</p>
+              <div class="case-card-result"><strong>+28%</strong><span>team communication consistency</span></div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+    <!-- 08 JOURNEY -->
+    <section class="journey journey-split section-light" data-section="journey" id="journey">
+  <div class="section-index">08 / TRAINING JOURNEY</div>
+
+  <div class="journey-split-wrap">
+    <div class="journey-split-intro" data-aos="fade-up">
+      <p class="eyebrow">FROM ASSESSMENT TO PROGRESS</p>
+      <h2 class="section-title">A clearer path to<br><em>communication growth.</em></h2>
+      <p class="journey-split-lead">
+        One focused journey, with every stage designed to move learning from the classroom
+        into everyday business conversations.
+      </p>
+    </div>
+
+    <div class="journey-stage" aria-label="Lexora training journey">
+      <div class="journey-col journey-col-left">
+        <article class="journey-float journey-float-left journey-float-1" data-journey-side="left">
+          <span class="journey-float-number">01</span>
+          <div>
+            <strong>ASSESS</strong>
+            <p>Understand the team’s current communication needs.</p>
+          </div>
+        </article>
+
+        <article class="journey-float journey-float-left journey-float-3" data-journey-side="left">
+          <span class="journey-float-number">03</span>
+          <div>
+            <strong>TRAIN</strong>
+            <p>Practise the language and behaviours that matter.</p>
+          </div>
+        </article>
+      </div>
+
+      <div class="journey-stage-image">
+        <div class="journey-image-glow"></div>
+        <img src="../assets/images/gang.jpg"
+             alt="Employees attending a corporate learning session">
+        <span class="journey-image-label">LEXORA / 08</span>
+      </div>
+
+      <div class="journey-col journey-col-right">
+        <article class="journey-float journey-float-right journey-float-2" data-journey-side="right">
+          <span class="journey-float-number">02</span>
+          <div>
+            <strong>DESIGN</strong>
+            <p>Build a programme around roles, goals and context.</p>
+          </div>
+        </article>
+
+        <article class="journey-float journey-float-right journey-float-4" data-journey-side="right">
+          <span class="journey-float-number">04</span>
+          <div>
+            <strong>MEASURE</strong>
+            <p>Track progress and turn learning into lasting habits.</p>
+          </div>
+        </article>
+      </div>
+    </div>
+
+    <div class="journey-proof">
+      <div class="journey-proof-avatars" aria-hidden="true">
+        <span>LM</span><span>AR</span><span>SK</span><span>JN</span>
+      </div>
+      <div class="journey-proof-copy">
+        <strong>Expert-led learning. Measurable progress.</strong>
+        <small>BUILT FOR HR TEAMS · TRACKED FROM DAY ONE</small>
+      </div>
+      <a href="contact.html" class="journey-proof-link">Build a programme <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+    </div>
+  </div>
+</section>
+
+    <!-- 09 CTA — Centered Editorial Closing Statement -->
+    <section class="final-cta final-cta-centered section-dark" id="contact" data-section="contact">
+      <div class="final-editorial-noise" aria-hidden="true"></div>
+
+      <div class="final-editorial-index">09 / NEXT CONVERSATION</div>
+
+      <div class="final-centered-content final-content">
+        <p class="eyebrow">READY TO START?</p>
+        <h2 class="final-centered-title">
+          Make the next<br>
+          <span>conversation</span><br>
+          count.
+        </h2>
+        <p class="final-centered-lead">
+          Build a communication programme shaped around your people,
+          your pace and the moments that matter.
+        </p>
+
+        <div class="final-centered-actions">
+          <a class="final-editorial-primary" href="contact.html">
+            <span>Start a Conversation</span>
+            <i class="fa-solid fa-arrow-up-right"></i>
+          </a>
+          <a class="final-editorial-secondary" href="login.html">
+            HR Login <i class="fa-solid fa-arrow-right"></i>
+          </a>
+        </div>
+      </div>
+
+      <div class="final-editorial-footer">
+        <span>LANGUAGE · LEADERSHIP · IMPACT</span>
+        <span>LEXORA / 2026</span>
+        <span>BUILT FOR BETTER WORK</span>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-container">
+      <!-- Column 1: Brand -->
+      <div class="footer-column footer-column--brand">
+        <a class="brand" href="index.html">
+          <span class="brand-mark"><i class="fa-solid fa-compass-drafting"></i></span>
+          <span class="brand-name">Lexora</span>
+        </a>
+        <p class="footer-description">Corporate language and communication training built for measurable workplace growth.</p>
+        <div class="footer-social">
+          <a href="404.html" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+          <a href="404.html" aria-label="Twitter"><i class="fa-brands fa-twitter"></i></a>
+          <a href="404.html" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+        </div>
+      </div>
+
+      <!-- Column 2: Quick Links -->
+      <div class="footer-column footer-column--links">
+        <h4 class="footer-heading">Quick Links</h4>
+        <nav class="footer-nav">
+          <a href="about-us.html">About Us</a>
+          <a href="programs.html">Programs</a>
+          <a href="delivery-modes.html">Delivery Modes</a>
+          <a href="case-studies.html">Case Studies</a>
+          <a href="contact.html">Contact</a>
+        </nav>
+      </div>
+
+      <!-- Column 3: Resources -->
+      <div class="footer-column footer-column--resources">
+        <h4 class="footer-heading">Resources</h4>
+        <nav class="footer-nav">
+          <a href="404.html">Blog</a>
+          <a href="404.html">Articles</a>
+          <a href="404.html">FAQs</a>
+          <a href="404.html">Support</a>
+          <a href="login.html">Login</a>
+        </nav>
+      </div>
+
+      <!-- Column 4: Contact Info -->
+      <div class="footer-column footer-column--contact">
+        <h4 class="footer-heading">Contact</h4>
+        <div class="footer-contact-info">
+          <div class="footer-contact-item">
+            <i class="fa-solid fa-envelope"></i>
+            <a href="mailto:info@lexora.com">info@lexora.com</a>
+          </div>
+          <div class="footer-contact-item">
+            <i class="fa-solid fa-phone"></i>
+            <a href="tel:+1234567890">+1 (234) 567-890</a>
+          </div>
+          <div class="footer-contact-item">
+            <i class="fa-solid fa-location-dot"></i>
+            <span>123 Business Ave, Suite 100<br>New York, NY 10001</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Footer Bottom -->
+    <div class="footer-bottom">
+      <div class="footer-bottom-content">
+        <span class="footer-copyright">© 2026 Lexora. All rights reserved.</span>
+        <span class="footer-tagline">Language · Leadership · Impact</span>
+      </div>
+    </div>
+  </footer>
+
+  <button class="back-to-top" id="backToTop" type="button" aria-label="Back to top"><i class="fa-solid fa-arrow-up"></i><span>TOP</span></button>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.7/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.7/ScrollTrigger.min.js"></script>
+  <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+  <script src="../assets/js/index.js"></script>
+</body>
+</html>
+
+
+
+

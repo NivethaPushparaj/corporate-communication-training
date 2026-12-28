@@ -1,0 +1,392 @@
+﻿<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Contact � Lexora">
+  <title>Contact � Lexora</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+  <link rel="stylesheet" href="../assets/css/style.css">
+  <link rel="stylesheet" href="../assets/css/rtl.css">
+  <link rel="stylesheet" href="../assets/css/darkmode.css">
+
+  <link rel="icon" type="image/svg+xml" href="../assets/images/lexora-favicon.svg">
+</head>
+<body>
+
+  <header class="site-header" id="siteHeader">
+    <a class="brand" href="index.html" aria-label="Lexora home">
+      <span class="brand-mark" aria-hidden="true"><i class="fa-solid fa-compass-drafting"></i></span>
+      <span class="brand-name">Lexora</span>
+    </a>
+    <nav class="desktop-nav" aria-label="Primary navigation">
+      <div class="nav-item has-dropdown">
+        <button class="nav-link dropdown-trigger" type="button" aria-expanded="false">Home <i class="fa-solid fa-chevron-down"></i></button>
+        <div class="dropdown-menu">
+          <a href="index.html">Home 1</a>
+          <a href="home-2.html">Home 2</a>
+        </div>
+      </div>
+      <a class="nav-link" href="about-us.html">About Us</a>
+      <a class="nav-link" href="programs.html">Programs</a>
+      <a class="nav-link" href="delivery-modes.html">Delivery Modes</a>
+      <a class="nav-link" href="case-studies.html">Case Studies</a>
+      <a class="nav-link" href="contact.html" aria-current="page">Contact</a>
+      <div class="nav-item has-dropdown">
+        <button class="nav-link dropdown-trigger" type="button" aria-expanded="false">Dashboard <i class="fa-solid fa-chevron-down"></i></button>
+        <div class="dropdown-menu dropdown-right">
+          <a href="admin-dashboard.html">Admin Dashboard</a>
+          <a href="user-dashboard.html">User Dashboard</a>
+        </div>
+      </div>
+    </nav>
+    <div class="header-tools">
+      <button class="icon-control" id="rtlToggle" type="button" aria-label="Toggle RTL direction" title="RTL"><i class="fa-solid fa-right-left"></i></button>
+      <button class="icon-control" id="themeToggle" type="button" aria-label="Toggle light and dark mode" title="Light / Dark"><i class="fa-solid fa-sun"></i></button>
+      <a class="login-link" href="login.html">Login <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+      <a class="header-cta" href="signup.html">Get started <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+    </div>
+    <div class="mobile-actions">
+      <button class="icon-control" id="rtlToggleMobile" type="button" aria-label="Toggle RTL direction"><i class="fa-solid fa-right-left"></i></button>
+      <button class="icon-control" id="themeToggleMobile" type="button" aria-label="Toggle light and dark mode"><i class="fa-solid fa-sun"></i></button>
+      <button class="menu-toggle" id="menuToggle" type="button" aria-label="Open menu" aria-expanded="false"><i class="fa-solid fa-bars"></i></button>
+    </div>
+  </header>
+
+  <div class="mobile-panel" id="mobilePanel" aria-hidden="true">
+    <div class="mobile-panel-inner">
+      <div class="mobile-nav-group">
+        <button class="mobile-parent" type="button" aria-expanded="false">Home <i class="fa-solid fa-chevron-down"></i></button>
+        <div class="mobile-submenu">
+          <a href="index.html">Home 1</a>
+          <a href="home-2.html">Home 2</a>
+        </div>
+      </div>
+      <a href="about-us.html">About Us</a>
+      <a href="programs.html">Programs</a>
+      <a href="delivery-modes.html">Delivery Modes</a>
+      <a href="case-studies.html">Case Studies</a>
+      <a href="contact.html" aria-current="page">Contact</a>
+      <div class="mobile-nav-group">
+        <button class="mobile-parent" type="button" aria-expanded="false">Dashboard <i class="fa-solid fa-chevron-down"></i></button>
+        <div class="mobile-submenu">
+          <a href="admin-dashboard.html">Admin Dashboard</a>
+          <a href="user-dashboard.html">User Dashboard</a>
+        </div>
+      </div>
+      <a class="mobile-login" href="login.html">Login <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+    </div>
+  </div>
+
+  <main>
+
+    <!-- S1: HERO BANNER (60vh) -->
+    <section class="ct-hero" id="ct-hero" aria-labelledby="ct-hero-title">
+      <div class="ct-hero__bg" aria-hidden="true">
+        <img src="../assets/images/vitaly-gariev-ddW9WMz77F0-unsplash.jpg" alt="">
+        <div class="ct-hero__scrim"></div>
+      </div>
+      <div class="ct-hero__index">01 / CONTACT</div>
+      <div class="ct-hero__inner">
+        <div class="ct-hero__copy">
+          <p class="ct-hero__eyebrow">START A CONVERSATION</p>
+          <h1 class="ct-hero__title" id="ct-hero-title">
+            <span>Let's Build</span>
+            <span>Something</span>
+            <span>Together.</span>
+          </h1>
+          <p class="ct-hero__sub">We respond within 48 hours. Every enquiry is read by a real person.</p>
+          <a class="ct-hero__cta" href="#ct-form">Send a Message <i class="fa-solid fa-arrow-down"></i></a>
+        </div>
+        <aside class="ct-hero__stats" aria-label="Quick stats">
+          <div class="ct-hero__stat">
+            <strong>48hr</strong><span>Average response time</span>
+          </div>
+          <div class="ct-hero__stat">
+            <strong>12+</strong><span>Countries served</span>
+          </div>
+          <div class="ct-hero__stat">
+            <strong>100%</strong><span>Tailored programmes</span>
+          </div>
+        </aside>
+      </div>
+      <div class="ct-hero__scroll" aria-hidden="true">
+        <span>SCROLL</span><i class="fa-solid fa-arrow-down"></i>
+      </div>
+    </section>
+
+    <!-- S2: CONTACT FORM + INFO -->
+    <section class="ct-form-sec" id="ct-form" aria-label="Contact form">
+      <div class="ct-form-sec__container">
+        <div class="ct-form-sec__grid">
+
+          <div class="ct-card ct-card--form js-ct-reveal">
+            <span class="ct-label">02 / GET IN TOUCH</span>
+            <h2>Drop us a message.</h2>
+            <p>Fill in the form and our team will be in touch within one business day.</p>
+            <form class="ct-form" novalidate>
+              <div class="ct-form__row">
+                <div class="ct-form__field">
+                  <label for="ct-name">Full Name</label>
+                  <input type="text" id="ct-name" placeholder="Jane Smith" required>
+                </div>
+                <div class="ct-form__field">
+                  <label for="ct-email">Work Email</label>
+                  <input type="email" id="ct-email" placeholder="jane@company.com" required>
+                </div>
+              </div>
+              <div class="ct-form__field">
+                <label for="ct-company">Company</label>
+                <input type="text" id="ct-company" placeholder="Your organisation">
+              </div>
+              <div class="ct-form__field">
+                <label for="ct-message">Message</label>
+                <textarea id="ct-message" rows="5" placeholder="Tell us about your team and goals..." required></textarea>
+              </div>
+              <button type="submit" class="ct-form__submit">
+                <span>Send Message</span> <i class="fa-solid fa-paper-plane" aria-hidden="true"></i>
+              </button>
+            </form>
+          </div>
+
+          <div class="ct-card ct-card--info js-ct-reveal">
+            <div class="ct-card__glow" aria-hidden="true"></div>
+            <div class="ct-card__noise" aria-hidden="true"></div>
+            <span class="ct-label">REACH US DIRECTLY</span>
+            <div class="ct-info-list">
+              <div class="ct-info-item">
+                <div class="ct-info-icon"><i class="fa-solid fa-envelope"></i></div>
+                <div>
+                  <p class="ct-info-label">Email</p>
+                  <a href="mailto:info@lexora.com">info@lexora.com</a>
+                </div>
+              </div>
+              <div class="ct-info-item">
+                <div class="ct-info-icon"><i class="fa-solid fa-phone"></i></div>
+                <div>
+                  <p class="ct-info-label">Phone</p>
+                  <a href="tel:+1234567890">+1 (234) 567-890</a>
+                </div>
+              </div>
+              <div class="ct-info-item">
+                <div class="ct-info-icon"><i class="fa-solid fa-location-dot"></i></div>
+                <div>
+                  <p class="ct-info-label">Head Office</p>
+                  <span>123 Business Ave, Suite 100<br>New York, NY 10001</span>
+                </div>
+              </div>
+              <div class="ct-info-item">
+                <div class="ct-info-icon"><i class="fa-brands fa-linkedin-in"></i></div>
+                <div>
+                  <p class="ct-info-label">LinkedIn</p>
+                  <a href="404.html">linkedin.com/company/lexora</a>
+                </div>
+              </div>
+            </div>
+            <div class="ct-location-map">
+              <div class="ct-location-map__heading">
+                <strong>US location</strong>
+                <span>New York, NY</span>
+              </div>
+              <iframe title="Map showing New York, USA" src="https://maps.google.com/maps?q=New%20York%2C%20NY%2010001&z=12&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+            </div>
+            <p class="ct-card__tag" aria-hidden="true">Talk. Build. Grow.</p>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- S3: OFFICE LOCATIONS -->
+    <section class="ct-offices" id="ct-offices" aria-label="Office locations">
+      <div class="ct-offices__inner">
+        <div class="ct-offices__heading js-ct-reveal">
+          <span class="ct-label">03 / OUR OFFICES</span>
+          <h2>Where to find us.</h2>
+        </div>
+        <div class="ct-offices__grid">
+          <article class="ct-office-card js-ct-reveal">
+            <div class="ct-office-card__img-wrap">
+              <img src="../assets/images/image-01.jpg" alt="Mumbai office">
+            </div>
+            <div class="ct-office-card__body">
+              <span class="ct-office-card__city"><i class="fa-solid fa-location-dot"></i> Mumbai</span>
+              <h3>South Asia Hub</h3>
+              <p>14 Marine Lines, Nariman Point<br>Mumbai � 400 001, India</p>
+              <a href="mailto:mumbai@lexora.com">mumbai@lexora.com</a>
+            </div>
+          </article>
+          <article class="ct-office-card js-ct-reveal">
+            <div class="ct-office-card__img-wrap">
+              <img src="../assets/images/image-08.jpg" alt="Dubai office">
+            </div>
+            <div class="ct-office-card__body">
+              <span class="ct-office-card__city"><i class="fa-solid fa-location-dot"></i> Dubai</span>
+              <h3>Middle East Hub</h3>
+              <p>Dubai International Financial Centre<br>Gate Village, Level 3, UAE</p>
+              <a href="mailto:dubai@lexora.com">dubai@lexora.com</a>
+            </div>
+          </article>
+          <article class="ct-office-card js-ct-reveal">
+            <div class="ct-office-card__img-wrap">
+              <img src="../assets/images/image-14.jpg" alt="London office">
+            </div>
+            <div class="ct-office-card__body">
+              <span class="ct-office-card__city"><i class="fa-solid fa-location-dot"></i> London</span>
+              <h3>Europe Hub</h3>
+              <p>30 St Mary Axe, The Gherkin<br>London EC3A 8BF, UK</p>
+              <a href="mailto:london@lexora.com">london@lexora.com</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- S4: WHAT HAPPENS AFTER YOU REACH OUT -->
+    <section class="ct-next" id="ct-next" aria-labelledby="ct-next-title">
+      <div class="ct-next__inner">
+        <div class="ct-next__copy">
+          <span class="ct-label">04 / WHAT HAPPENS NEXT</span>
+          <h2 id="ct-next-title">A real person.<br><em>A clear next step.</em></h2>
+          <p>Every enquiry is read by our team. We learn what your people need, then suggest a practical next step for your organisation.</p>
+          <a class="ct-next__link" href="#ct-form">Tell us about your team <i class="fa-solid fa-arrow-right"></i></a>
+          <div class="ct-next__promise"><span class="ct-next__promise-dot" aria-hidden="true"></span><span><strong>Within 48 business hours</strong><br>A personal response from the Lexora team.</span></div>
+        </div>
+
+        <div class="ct-next__thread" aria-label="What to expect after sending an enquiry">
+          <div class="ct-next__thread-head">
+            <span class="ct-next__avatar" aria-hidden="true"><i class="fa-solid fa-compass-drafting"></i></span>
+            <span><strong>LEXORA CONTACT DESK</strong><small>Enquiry follow-up</small></span>
+            <span class="ct-next__online"><i></i> HERE TO HELP</span>
+          </div>
+          <div class="ct-next__messages">
+            <article class="ct-next__message ct-next__message--you">
+              <span>YOUR ENQUIRY</span>
+              <p>Tell us about your team, your goals, and the communication challenges you want to work on.</p>
+            </article>
+            <div class="ct-next__typing" aria-label="Our team is preparing a personal reply">
+              <span></span><span></span><span></span><small>Our team reviews your note</small>
+            </div>
+            <article class="ct-next__message ct-next__message--reply">
+              <span>A PERSONAL REPLY</span>
+              <p>A real person gets back to you within 48 business hours with a useful next step.</p>
+            </article>
+            <article class="ct-next__message ct-next__message--call">
+              <span class="ct-next__call-icon"><i class="fa-regular fa-calendar-check"></i></span>
+              <span><strong>THEN, IF IT'S A FIT</strong><small>A relaxed 30-minute discovery call.</small></span>
+              <i class="fa-solid fa-arrow-up-right-from-square"></i>
+            </article>
+          </div>
+          <div class="ct-next__thread-foot"><i class="fa-solid fa-lock" aria-hidden="true"></i> No pressure. Just a useful conversation.</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- S5: FAQ ACCORDION -->
+    <section class="ct-faq" id="ct-faq" aria-label="Frequently asked questions">
+      <div class="ct-faq__inner">
+        <div class="ct-faq__heading js-ct-reveal">
+          <span class="ct-label">05 / FAQ</span>
+          <h2>Common questions.</h2>
+        </div>
+        <div class="ct-faq__list js-ct-reveal">
+          <details class="ct-faq__item">
+            <summary class="ct-faq__q">What is the best way to reach you?<i class="fa-solid fa-plus ct-faq__icon"></i></summary>
+            <div class="ct-faq__a"><p>Email is always the fastest route � info@lexora.com. We also monitor LinkedIn daily. For urgent matters, call us directly on +1 (234) 567-890.</p></div>
+          </details>
+          <details class="ct-faq__item">
+            <summary class="ct-faq__q">Do you offer a free consultation?<i class="fa-solid fa-plus ct-faq__icon"></i></summary>
+            <div class="ct-faq__a"><p>Yes. Every new client engagement begins with a no-obligation 30-minute discovery call where we learn about your team and your specific communication challenges.</p></div>
+          </details>
+          <details class="ct-faq__item">
+            <summary class="ct-faq__q">How quickly do you respond?<i class="fa-solid fa-plus ct-faq__icon"></i></summary>
+            <div class="ct-faq__a"><p>We aim to respond to all enquiries within 48 business hours. During peak periods, our team will acknowledge receipt immediately and follow up shortly after.</p></div>
+          </details>
+          <details class="ct-faq__item">
+            <summary class="ct-faq__q">Can I schedule a call directly?<i class="fa-solid fa-plus ct-faq__icon"></i></summary>
+            <div class="ct-faq__a"><p>Absolutely. Once you fill in the contact form above, our team will reply with a calendar link so you can book a slot that works for your time zone.</p></div>
+          </details>
+          <details class="ct-faq__item">
+            <summary class="ct-faq__q">Do you work with international clients?<i class="fa-solid fa-plus ct-faq__icon"></i></summary>
+            <div class="ct-faq__a"><p>Yes � we operate across 12+ countries. All programmes can be delivered fully remotely, with live sessions scheduled to accommodate global time zones seamlessly.</p></div>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- S6: FINAL CTA STRIP -->
+    <section class="ct-cta" id="ct-cta" aria-label="Final call to action">
+      <div class="ct-cta__inner js-ct-reveal">
+        <span class="ct-cta__eyebrow">READY WHEN YOU ARE</span>
+        <h2 class="ct-cta__title" id="ct-cta-title"></h2>
+        <a href="#ct-form" class="ct-cta__btn">Send us a message <i class="fa-solid fa-arrow-up"></i></a>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-container">
+      <div class="footer-column footer-column--brand">
+        <a class="brand" href="index.html">
+          <span class="brand-mark"><i class="fa-solid fa-compass-drafting"></i></span>
+          <span class="brand-name">Lexora</span>
+        </a>
+        <p class="footer-description">Corporate language and communication training built for measurable workplace growth.</p>
+        <div class="footer-social">
+          <a href="404.html" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+          <a href="404.html" aria-label="Twitter"><i class="fa-brands fa-twitter"></i></a>
+          <a href="404.html" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+        </div>
+      </div>
+      <div class="footer-column footer-column--links">
+        <h4 class="footer-heading">Quick Links</h4>
+        <nav class="footer-nav">
+          <a href="about-us.html">About Us</a>
+          <a href="programs.html">Programs</a>
+          <a href="delivery-modes.html">Delivery Modes</a>
+          <a href="case-studies.html">Case Studies</a>
+          <a href="contact.html">Contact</a>
+        </nav>
+      </div>
+      <div class="footer-column footer-column--resources">
+        <h4 class="footer-heading">Resources</h4>
+        <nav class="footer-nav">
+          <a href="404.html">Blog</a>
+          <a href="404.html">Articles</a>
+          <a href="404.html">FAQs</a>
+          <a href="404.html">Support</a>
+          <a href="login.html">Login</a>
+        </nav>
+      </div>
+      <div class="footer-column footer-column--contact">
+        <h4 class="footer-heading">Contact</h4>
+        <div class="footer-contact-info">
+          <div class="footer-contact-item"><i class="fa-solid fa-envelope"></i><a href="mailto:info@lexora.com">info@lexora.com</a></div>
+          <div class="footer-contact-item"><i class="fa-solid fa-phone"></i><a href="tel:+1234567890">+1 (234) 567-890</a></div>
+          <div class="footer-contact-item"><i class="fa-solid fa-location-dot"></i><span>123 Business Ave, Suite 100<br>New York, NY 10001</span></div>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="footer-bottom-content">
+        <span class="footer-copyright">� 2026 Lexora. All rights reserved.</span>
+        <span class="footer-tagline">Language � Leadership � Impact</span>
+      </div>
+    </div>
+  </footer>
+
+  <button class="back-to-top" id="backToTop" type="button" aria-label="Back to top">
+    <i class="fa-solid fa-arrow-up"></i><span>TOP</span>
+  </button>
+
+  <script src="../assets/js/index.js"></script>
+
+</body>
+</html>
+
+
+

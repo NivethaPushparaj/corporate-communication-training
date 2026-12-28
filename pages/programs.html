@@ -1,0 +1,878 @@
+﻿<!DOCTYPE html><html lang="en" dir="ltr"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><meta name="description" content="Programs � Lexora"><title>Programs � Lexora</title><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;600;700&family=Manrope:wght@600;800&display=swap" rel="stylesheet"><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" crossorigin="anonymous"><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/brands.min.css" crossorigin="anonymous"><link rel="stylesheet" href="../assets/css/style.css"><link rel="stylesheet" href="../assets/css/rtl.css"><link rel="stylesheet" href="../assets/css/darkmode.css">
+  <link rel="icon" type="image/svg+xml" href="../assets/images/lexora-favicon.svg">
+</head><body><header class="site-header" id="siteHeader">
+    <a class="brand" href="index.html" aria-label="Lexora home">
+      <span class="brand-mark" aria-hidden="true"><i class="fa-solid fa-compass-drafting"></i></span>
+      <span class="brand-name">Lexora</span>
+    </a>
+
+    <nav class="desktop-nav" aria-label="Primary navigation">
+      <div class="nav-item has-dropdown">
+        <button class="nav-link dropdown-trigger" type="button" aria-expanded="false">Home <i class="fa-solid fa-chevron-down"></i></button>
+        <div class="dropdown-menu">
+          <a href="index.html">Home 1</a>
+          <a href="home-2.html">Home 2</a>
+        </div>
+      </div>
+      <a class="nav-link" href="about-us.html">About Us</a>
+      <a class="nav-link" href="programs.html" aria-current="page">Programs</a>
+      <a class="nav-link" href="delivery-modes.html">Delivery Modes</a>
+      <a class="nav-link" href="case-studies.html">Case Studies</a>
+      <a class="nav-link" href="contact.html">Contact</a>
+      <div class="nav-item has-dropdown">
+        <button class="nav-link dropdown-trigger" type="button" aria-expanded="false">Dashboard <i class="fa-solid fa-chevron-down"></i></button>
+        <div class="dropdown-menu dropdown-right">
+          <a href="admin-dashboard.html">Admin Dashboard</a>
+          <a href="user-dashboard.html">User Dashboard</a>
+        </div>
+      </div>
+    </nav>
+
+    <div class="header-tools">
+      <button class="icon-control" id="rtlToggle" type="button" aria-label="Toggle RTL direction" title="RTL"><i class="fa-solid fa-right-left"></i></button>
+      <button class="icon-control" id="themeToggle" type="button" aria-label="Toggle light and dark mode" title="Light / Dark"><i class="fa-solid fa-sun"></i></button>
+      <a class="login-link" href="login.html">Login <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+      <a class="header-cta" href="signup.html">Get started <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+    </div>
+
+    <div class="mobile-actions">
+      <button class="icon-control" id="rtlToggleMobile" type="button" aria-label="Toggle RTL direction"><i class="fa-solid fa-right-left"></i></button>
+      <button class="icon-control" id="themeToggleMobile" type="button" aria-label="Toggle light and dark mode"><i class="fa-solid fa-sun"></i></button>
+      <button class="menu-toggle" id="menuToggle" type="button" aria-label="Open menu" aria-expanded="false"><i class="fa-solid fa-bars"></i></button>
+    </div>
+  </header>
+
+  <div class="mobile-panel" id="mobilePanel" aria-hidden="true">
+    <div class="mobile-panel-inner">
+      <div class="mobile-nav-group">
+        <button class="mobile-parent" type="button" aria-expanded="false">Home <i class="fa-solid fa-chevron-down"></i></button>
+        <div class="mobile-submenu">
+          <a href="index.html">Home 1</a>
+          <a href="home-2.html">Home 2</a>
+        </div>
+      </div>
+      <a href="about-us.html">About Us</a>
+      <a href="programs.html" aria-current="page">Programs</a>
+      <a href="delivery-modes.html">Delivery Modes</a>
+      <a href="case-studies.html">Case Studies</a>
+      <a href="contact.html">Contact</a>
+      <div class="mobile-nav-group">
+        <button class="mobile-parent" type="button" aria-expanded="false">Dashboard <i class="fa-solid fa-chevron-down"></i></button>
+        <div class="mobile-submenu">
+          <a href="admin-dashboard.html">Admin Dashboard</a>
+          <a href="user-dashboard.html">User Dashboard</a>
+        </div>
+      </div>
+      <a class="mobile-login" href="login.html">Login <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+    </div>
+  </div>
+
+  <main>
+
+    <!-- 01 BANNER � compact 60vh intro banner. Headline mask-reveals on load,
+         CTA chips fade in after. -->
+    <section class="programs-banner section-dark" id="programs-banner" data-section="banner">
+      <div class="programs-banner-bg" aria-hidden="true">
+        <img src="../assets/images/gangs.jpg" alt="">
+        <div class="programs-banner-scrim"></div>
+      </div>
+      <div class="section-index">01 / PROGRAMS</div>
+
+      <div class="programs-banner-inner">
+        <p class="eyebrow" id="pbEyebrow">LEXORA PROGRAMS</p>
+
+        <h1 class="display-title programs-banner-title" id="pbTitle">
+          <span class="pb-line"><span>Programmes Built</span></span>
+          <span class="pb-line"><span>Around Real Work</span></span>
+        </h1>
+
+        <p class="programs-banner-sub" id="pbSub">Business English and presentation skills training, shaped around the meetings, emails and calls your teams handle every day.</p>
+
+        <div class="programs-banner-cta" id="pbCta">
+          <a class="text-cta cta-invert" href="#program-tracks" data-tab="business-english">Business English <i class="fa-solid fa-arrow-right"></i></a>
+          <a class="text-cta cta-invert" href="#program-tracks" data-tab="presentation-skills">Presentation Skills <i class="fa-solid fa-arrow-right"></i></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 02 PROGRAM TRACKS � left: two vertical marquees scrolling opposite directions,
+         filling the section edge-to-edge. right: tabbed content (Business English / Presentation Skills). -->
+    <section class="pg-tracks section-light" id="program-tracks" data-section="tracks">
+      <div class="section-index">02 / PROGRAM TRACKS</div>
+
+      <div class="pg-tracks-grid">
+
+        <div class="pg-tracks-marquees" aria-hidden="true">
+          <div class="pg-marquee pg-marquee-down">
+            <div class="pg-marquee-track">
+              <div class="pg-marquee-item"><img src="../assets/images/pexels-rdne-7647961.jpg" alt=""></div>
+              <div class="pg-marquee-item"><img src="../assets/images/thisisengineering-h6gCRTCxM7o-unsplash.jpg" alt=""></div>
+              <div class="pg-marquee-item"><img src="../assets/images/pexels-yankrukov-7794078.jpg" alt=""></div>
+              <div class="pg-marquee-item"><img src="../assets/images/quilia-1-aA2Fadydc-unsplash.jpg" alt=""></div>
+              <div class="pg-marquee-item"><img src="../assets/images/image-11.jpg" alt=""></div>
+              <div class="pg-marquee-item"><img src="../assets/images/image-13.jpg" alt=""></div>
+              <div class="pg-marquee-item"><img src="../assets/images/image-18.jpg" alt=""></div>
+              <div class="pg-marquee-item"><img src="../assets/images/image-21.jpg" alt=""></div>
+              <div class="pg-marquee-item"><img src="../assets/images/image-25.jpg" alt=""></div>
+              <div class="pg-marquee-item"><img src="../assets/images/image-01.jpg" alt=""></div>
+              <div class="pg-marquee-item"><img src="../assets/images/image-02.jpg" alt=""></div>
+              <div class="pg-marquee-item"><img src="../assets/images/image-03.jpg" alt=""></div>
+              <div class="pg-marquee-item"><img src="../assets/images/image-04.jpg" alt=""></div>
+              <div class="pg-marquee-item"><img src="../assets/images/image-05.jpg" alt=""></div>
+              <div class="pg-marquee-item"><img src="../assets/images/image-06.jpg" alt=""></div>
+              <div class="pg-marquee-item"><img src="../assets/images/image-07.jpg" alt=""></div>
+            </div>
+          </div>
+          <div class="pg-marquee pg-marquee-up">
+            <div class="pg-marquee-track">
+              <div class="pg-marquee-item"><img src="../assets/images/image-09.jpg" alt=""></div>
+              <div class="pg-marquee-item"><img src="../assets/images/portrait-happy-woman-with-digital-tablet.jpg" alt=""></div>
+              <div class="pg-marquee-item"><img src="../assets/images/vitaly-gariev-QLYH-AU2p60-unsplash.jpg" alt=""></div>
+              <div class="pg-marquee-item"><img src="../assets/images/img1.jpg" alt=""></div>
+              <div class="pg-marquee-item"><img src="../assets/images/image-15.jpg" alt=""></div>
+              <div class="pg-marquee-item"><img src="../assets/images/image-24.jpg" alt=""></div>
+              <div class="pg-marquee-item"><img src="../assets/images/image-26.jpg" alt=""></div>
+              <div class="pg-marquee-item"><img src="../assets/images/timur-shakerzianov-YlPCH249qHE-unsplash.jpg" alt=""></div>
+              <div class="pg-marquee-item"><img src="../assets/images/img2.jpg" alt=""></div>
+              <div class="pg-marquee-item"><img src="../assets/images/img3.jpg" alt=""></div>
+              <div class="pg-marquee-item"><img src="../assets/images/img4.jpg" alt=""></div>
+              <div class="pg-marquee-item"><img src="../assets/images/img5.jpg" alt=""></div>
+              <div class="pg-marquee-item"><img src="../assets/images/img6.jpg" alt=""></div>
+              <div class="pg-marquee-item"><img src="../assets/images/img7.jpg" alt=""></div>
+              <div class="pg-marquee-item"><img src="../assets/images/img8.jpg" alt=""></div>
+              <div class="pg-marquee-item"><img src="../assets/images/img9.jpg" alt=""></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="pg-tracks-content">
+          <p class="eyebrow">CHOOSE YOUR TRACK</p>
+          <h2 class="section-title">Two Tracks. One<br>Communication Standard.</h2>
+
+          <div class="pg-tabs" id="pgTabs" role="tablist">
+            <button class="pg-tab is-active" type="button" data-tab="business-english" role="tab" aria-selected="true">Business English</button>
+            <button class="pg-tab" type="button" data-tab="presentation-skills" role="tab" aria-selected="false">Presentation Skills</button>
+            <span class="pg-tab-indicator" id="pgTabIndicator" aria-hidden="true"></span>
+          </div>
+
+          <div class="pg-panels" id="pgPanels">
+
+            <div class="pg-panel is-active" data-panel="business-english" role="tabpanel">
+              <ul class="pg-panel-meta">
+                <li><i class="fa-solid fa-clock"></i>8 Weeks</li>
+                <li><i class="fa-solid fa-display"></i>Live Virtual / Hybrid</li>
+                <li><i class="fa-solid fa-signal"></i>B1 → C1</li>
+              </ul>
+              <p class="pg-panel-desc">Meetings, emails and client calls � built around the language your teams actually use at work.</p>
+              <ul class="pg-panel-focus">
+                <li><i class="fa-solid fa-check"></i>Email &amp; Written Communication</li>
+                <li><i class="fa-solid fa-check"></i>Meeting &amp; Negotiation Language</li>
+                <li><i class="fa-solid fa-check"></i>Client-Facing Conversation</li>
+                <li><i class="fa-solid fa-check"></i>Grammar For Professional Contexts</li>
+                <li><i class="fa-solid fa-check"></i>Professional Vocabulary &amp; Fluency</li>
+                <li><i class="fa-solid fa-check"></i>Report &amp; Proposal Writing</li>
+                <li><i class="fa-solid fa-check"></i>Cross-Cultural Communication</li>
+                <li><i class="fa-solid fa-check"></i>Active Listening &amp; Clarification</li>
+              </ul>
+            </div>
+
+            <div class="pg-panel" data-panel="presentation-skills" role="tabpanel">
+              <ul class="pg-panel-meta">
+                <li><i class="fa-solid fa-clock"></i>6 Weeks</li>
+                <li><i class="fa-solid fa-display"></i>In-Person / Live Virtual</li>
+                <li><i class="fa-solid fa-signal"></i>All Levels</li>
+              </ul>
+              <p class="pg-panel-desc">Structure, delivery and stage presence � for pitches, town halls and client presentations.</p>
+              <ul class="pg-panel-focus">
+                <li><i class="fa-solid fa-check"></i>Storytelling &amp; Structure</li>
+                <li><i class="fa-solid fa-check"></i>Voice, Pace &amp; Body Language</li>
+                <li><i class="fa-solid fa-check"></i>Slide Design Principles</li>
+                <li><i class="fa-solid fa-check"></i>Handling Q&amp;A Under Pressure</li>
+              </ul>
+            </div>
+
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- 03 PROGRAMME JOURNEY � animated integration-style flow diagram -->
+    <section class="pg-journey section-light" id="pg-journey" data-section="journey">
+      <div class="section-index">03 / PROGRAMME JOURNEY</div>
+
+      <div class="pg-journey-inner">
+        <div class="pg-journey-diagram" id="pgJourneyDiagram">
+
+          <svg class="pg-journey-svg" viewBox="0 0 1200 420" preserveAspectRatio="none" aria-hidden="true">
+            <path class="pg-journey-path pg-journey-path-outer" d="M90,300 Q90,412 180,412 L1020,412 Q1110,412 1110,300"></path>
+            <path class="pg-journey-path" data-path="1" d="M90,300 C210,300 210,195 330,195"></path>
+            <path class="pg-journey-path" data-path="2" d="M330,195 C450,195 480,90 600,90"></path>
+            <path class="pg-journey-path" data-path="3" d="M600,90 C720,90 750,195 870,195"></path>
+            <path class="pg-journey-path" data-path="4" d="M870,195 C990,195 990,300 1110,300"></path>
+          </svg>
+
+          <span class="pg-journey-dot" style="left:17.5%;top:70.7%"></span>
+          <span class="pg-journey-dot" style="left:38.75%;top:33.8%"></span>
+          <span class="pg-journey-dot" style="left:61.25%;top:33.8%"></span>
+          <span class="pg-journey-dot" style="left:82.5%;top:70.7%"></span>
+
+          <div class="pg-journey-node" style="left:7.5%;top:71.4%" data-node="1">
+            <span class="pg-node-circle pg-node-mono"><i class="fa-solid fa-magnifying-glass-chart"></i></span>
+            <span class="pg-node-label">Assess</span>
+          </div>
+          <div class="pg-journey-node" style="left:27.5%;top:46.4%" data-node="2">
+            <span class="pg-node-circle pg-node-mono"><i class="fa-solid fa-pen-ruler"></i></span>
+            <span class="pg-node-label">Design</span>
+          </div>
+          <div class="pg-journey-node pg-journey-node-center" style="left:50%;top:21.4%" data-node="3">
+            <span class="pg-node-circle pg-node-mono pg-node-mono-invert"><i class="fa-solid fa-comments"></i></span>
+            <span class="pg-node-label">Coach</span>
+          </div>
+          <div class="pg-journey-node" style="left:72.5%;top:46.4%" data-node="4">
+            <span class="pg-node-circle pg-node-mono"><i class="fa-solid fa-rotate"></i></span>
+            <span class="pg-node-label">Practice</span>
+          </div>
+          <div class="pg-journey-node" style="left:92.5%;top:71.4%" data-node="5">
+            <span class="pg-node-circle pg-node-mono"><i class="fa-solid fa-star"></i></span>
+            <span class="pg-node-label">Certify</span>
+          </div>
+
+          <div class="pg-journey-center" id="pgJourneyCenter">
+            <span class="pg-journey-pill">Programme Journey</span>
+            <h2 class="pg-journey-title">A Learning Path Built<br>Around Your Team</h2>
+            <p class="pg-journey-sub">From first assessment to certification � every stage measured.</p>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- 04 PROGRAMME OUTCOMES � centered intro + asymmetric bento mosaic grid -->
+    <section class="pg-outcomes section-light" id="pg-outcomes" data-section="outcomes">
+      <div class="section-index">04 / PROGRAMME OUTCOMES</div>
+
+      <div class="pg-outcomes-inner">
+
+        <div class="pg-outcomes-head" id="pgOutcomesHead">
+          <p class="eyebrow">PROGRAMME OUTCOMES</p>
+          <h2 class="pg-outcomes-title">
+            Give Your Team The Confidence<br>To Communicate, Anywhere
+          </h2>
+          <p class="pg-outcomes-sub">
+            From boardroom presentations to client emails, our programmes build
+            measurable communication confidence � one team, one milestone at a time.
+          </p>
+          <div class="pg-outcomes-cta">
+            <a class="btn-solid" href="contact.html">Book a Demo</a>
+            <a class="btn-outline" href="case-studies.html">View Case Studies</a>
+          </div>
+        </div>
+
+        <div class="pg-outcomes-grid" id="pgOutcomesGrid">
+
+          <div class="pg-tile pg-tile-photo" data-tile="1">
+            <img src="../assets/images/image-14.jpg" alt="Team in a Lexora coaching session">
+            <span class="pg-tile-caption">Be The Reason A<br>Team Finds Its Voice</span>
+          </div>
+
+          <div class="pg-tile pg-tile-stat" data-tile="2">
+            <span class="pg-tile-stat-value" data-count-to="85" data-suffix="%">0%</span>
+            <span class="pg-tile-stat-label">Increase in meeting confidence</span>
+          </div>
+
+          <div class="pg-tile pg-tile-photo pg-tile-plain" data-tile="3">
+            <img src="../assets/images/image-22.jpg" alt="Professional trained through a Lexora programme">
+          </div>
+
+          <div class="pg-tile pg-tile-stat pg-tile-stat-alt" data-tile="4">
+            <span class="pg-tile-stat-value" data-count-to="200" data-suffix="+">0+</span>
+            <span class="pg-tile-stat-label">Certified coaches training teams every day</span>
+          </div>
+
+          <div class="pg-tile pg-tile-accent pg-tile-tall" data-tile="5">
+            <p class="pg-tile-accent-text">Join 500+ teams building better communication.</p>
+            <a class="pg-tile-btn" href="contact.html">Join a Cohort</a>
+          </div>
+
+          <div class="pg-tile pg-tile-photo pg-tile-tall" data-tile="6">
+            <img src="../assets/images/image-19.jpg" alt="Team workshop session">
+            <span class="pg-tile-caption">Inspire Confidence,<br>Inspire Growth</span>
+          </div>
+
+          <div class="pg-tile pg-tile-mark" data-tile="7">
+            <p class="pg-tile-mark-text">ONE<span>Team,</span><span>Standard,</span><span>Language</span></p>
+          </div>
+
+          <div class="pg-tile pg-tile-photo" data-tile="8">
+            <img src="../assets/images/image-16.jpg" alt="Team communicating with confidence">
+            <span class="pg-tile-caption">Give The Gift<br>Of Confidence</span>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- 05 CUBE REVEAL � scroll-pinned cube spins into view, then dismantles:
+         3 faces settle into the left rail, 3 into the right rail, and the
+         programme statement resolves in the centre. -->
+    <section class="pg-cube-reveal section-light" id="pg-cube" data-section="cube-reveal">
+      <div class="section-index">05 / INSIDE THE PROGRAMME</div>
+
+      <div class="pg-cube-pin" id="pgCubePin">
+
+        <div class="pg-cube-stage" id="pgCubeStage" aria-hidden="true">
+          <div class="pg-cube" id="pgCube">
+            <div class="pg-cube-face pg-cube-face-front"><img src="../assets/images/image-23.jpg" alt=""></div>
+            <div class="pg-cube-face pg-cube-face-back"><img src="../assets/images/gang3.jpg" alt=""></div>
+            <div class="pg-cube-face pg-cube-face-right"><img src="../assets/images/image-17.jpg" alt=""></div>
+            <div class="pg-cube-face pg-cube-face-left"><img src="../assets/images/image-20.jpg" alt=""></div>
+            <div class="pg-cube-face pg-cube-face-top"><img src="../assets/images/img10.jpg" alt=""></div>
+            <div class="pg-cube-face pg-cube-face-bottom"><img src="../assets/images/image-10.jpg" alt=""></div>
+          </div>
+        </div>
+
+        <div class="pg-cube-rail pg-cube-rail-left" id="pgRailLeft">
+          <div class="pg-cube-piece pg-cube-piece-left"><img src="../assets/images/img11.jpg" alt="Negotiation practice between two colleagues"></div>
+          <div class="pg-cube-piece pg-cube-piece-left"><img src="../assets/images/image-12.jpg" alt="Presenting ideas on a pinboard"></div>
+          <div class="pg-cube-piece pg-cube-piece-left"><img src="../assets/images/img12.jpg" alt="One-to-one coaching conversation"></div>
+        </div>
+
+        <div class="pg-cube-content" id="pgCubeContent">
+          <p class="eyebrow">INSIDE THE PROGRAMME</p>
+          <h2 class="pg-cube-title">One Method.<br>Every Room You<br>Walk Into.</h2>
+          <p class="pg-cube-sub">From boardroom negotiations to daily team huddles, the same coaching method adapts to every conversation your people have at work.</p>
+          <div class="pg-cube-cta">
+            <a class="btn-solid" href="case-studies.html">See How It Works</a>
+            <a class="btn-outline" href="#program-tracks">Explore Tracks</a>
+          </div>
+        </div>
+
+        <div class="pg-cube-rail pg-cube-rail-right" id="pgRailRight">
+          <div class="pg-cube-piece pg-cube-piece-right"><img src="../assets/images/image-08.jpg" alt="Team huddle viewed from above"></div>
+          <div class="pg-cube-piece pg-cube-piece-right"><img src="../assets/images/img13.jpg" alt="Confident professional after training"></div>
+          <div class="pg-cube-piece pg-cube-piece-right"><img src="../assets/images/pop.jpg" alt="Confident professional with arms crossed"></div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- 06 ROI SNAPSHOT � interactive calculator. Moving the team-size slider
+         live-updates a confidence ring, two big numbers, a programme-length
+         figure and a before/after comparison bar. -->
+    <section class="pg-roi section-dark" id="pg-roi" data-section="roi">
+      <div class="section-index">06 / ESTIMATE YOUR IMPACT</div>
+
+      <div class="pg-roi-inner">
+        <div class="pg-roi-head" id="pgRoiHead">
+          <p class="eyebrow">ROI SNAPSHOT</p>
+          <h2 class="section-title">See What Better<br>Communication Is Worth</h2>
+          <p class="pg-roi-sub">Move the slider to match your team size and watch the estimated impact update in real time.</p>
+        </div>
+
+        <div class="pg-roi-panel" id="pgRoiPanel">
+
+          <div class="pg-roi-control">
+            <div class="pg-roi-control-head">
+              <span class="pg-roi-control-label">Team Size</span>
+              <span class="pg-roi-control-value" id="roiTeamValue">50 people</span>
+            </div>
+            <input type="range" class="pg-roi-slider" id="roiTeamSlider" min="5" max="500" step="5" value="50" aria-label="Team size" aria-valuetext="50 people">
+            <div class="pg-roi-slider-scale"><span>5</span><span>500+</span></div>
+          </div>
+
+          <div class="pg-roi-metrics" id="roiMetrics">
+
+            <div class="pg-roi-metric">
+              <div class="pg-roi-ring">
+                <svg viewBox="0 0 120 120" aria-hidden="true">
+                  <circle class="pg-roi-ring-track" cx="60" cy="60" r="52"></circle>
+                  <circle class="pg-roi-ring-fill" id="roiRingFill" cx="60" cy="60" r="52"></circle>
+                </svg>
+                <span class="pg-roi-ring-value" id="roiConfidenceValue">0%</span>
+              </div>
+              <p class="pg-roi-metric-label">Avg. confidence increase</p>
+            </div>
+
+            <div class="pg-roi-metric pg-roi-metric-bignum">
+              <span class="pg-roi-bignum" id="roiHoursValue">0</span>
+              <p class="pg-roi-metric-label">Hours saved / month in re-explained emails &amp; meetings</p>
+            </div>
+
+            <div class="pg-roi-metric pg-roi-metric-bignum">
+              <span class="pg-roi-bignum" id="roiCoachesValue">0</span>
+              <p class="pg-roi-metric-label">Certified coaches assigned to your teams</p>
+            </div>
+
+            <div class="pg-roi-metric pg-roi-metric-bignum">
+              <span class="pg-roi-bignum"><span id="roiWeeksValue">0</span> wks</span>
+              <p class="pg-roi-metric-label">Estimated programme length to reach fluency goals</p>
+            </div>
+
+          </div>
+
+          <div class="pg-roi-compare">
+            <div class="pg-roi-compare-row">
+              <span class="pg-roi-compare-label">Today</span>
+              <div class="pg-roi-compare-track"><div class="pg-roi-compare-fill pg-roi-compare-fill-today" id="roiBarToday"></div></div>
+              <span class="pg-roi-compare-num" id="roiBarTodayNum">45%</span>
+            </div>
+            <div class="pg-roi-compare-row">
+              <span class="pg-roi-compare-label">With Lexora</span>
+              <div class="pg-roi-compare-track"><div class="pg-roi-compare-fill pg-roi-compare-fill-lexora" id="roiBarLexora"></div></div>
+              <span class="pg-roi-compare-num" id="roiBarLexoraNum">0%</span>
+            </div>
+          </div>
+
+          <div class="pg-roi-cta">
+            <a class="btn-solid" href="contact.html">Get a Custom Estimate</a>
+            <span class="pg-roi-note">Estimates are illustrative and based on typical programme outcomes.</span>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 07 to be designed next -->
+
+  </main>
+
+<footer class="site-footer">
+    <div class="footer-container">
+      <!-- Column 1: Brand -->
+      <div class="footer-column footer-column--brand">
+        <a class="brand" href="index.html">
+          <span class="brand-mark"><i class="fa-solid fa-compass-drafting"></i></span>
+          <span class="brand-name">Lexora</span>
+        </a>
+        <p class="footer-description">Corporate language and communication training built for measurable workplace growth.</p>
+        <div class="footer-social">
+          <a href="404.html" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+          <a href="404.html" aria-label="Twitter"><i class="fa-brands fa-twitter"></i></a>
+          <a href="404.html" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+        </div>
+      </div>
+
+      <!-- Column 2: Quick Links -->
+      <div class="footer-column footer-column--links">
+        <h4 class="footer-heading">Quick Links</h4>
+        <nav class="footer-nav">
+          <a href="about-us.html">About Us</a>
+          <a href="programs.html">Programs</a>
+          <a href="delivery-modes.html">Delivery Modes</a>
+          <a href="case-studies.html">Case Studies</a>
+          <a href="contact.html">Contact</a>
+        </nav>
+      </div>
+
+      <!-- Column 3: Resources -->
+      <div class="footer-column footer-column--resources">
+        <h4 class="footer-heading">Resources</h4>
+        <nav class="footer-nav">
+          <a href="404.html">Blog</a>
+          <a href="404.html">Articles</a>
+          <a href="404.html">FAQs</a>
+          <a href="404.html">Support</a>
+          <a href="login.html">Login</a>
+        </nav>
+      </div>
+
+      <!-- Column 4: Contact Info -->
+      <div class="footer-column footer-column--contact">
+        <h4 class="footer-heading">Contact</h4>
+        <div class="footer-contact-info">
+          <div class="footer-contact-item">
+            <i class="fa-solid fa-envelope"></i>
+            <a href="mailto:info@lexora.com">info@lexora.com</a>
+          </div>
+          <div class="footer-contact-item">
+            <i class="fa-solid fa-phone"></i>
+            <a href="tel:+1234567890">+1 (234) 567-890</a>
+          </div>
+          <div class="footer-contact-item">
+            <i class="fa-solid fa-location-dot"></i>
+            <span>123 Business Ave, Suite 100<br>New York, NY 10001</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Footer Bottom -->
+    <div class="footer-bottom">
+      <div class="footer-bottom-content">
+        <span class="footer-copyright">� 2026 Lexora. All rights reserved.</span>
+        <span class="footer-tagline">Language � Leadership � Impact</span>
+      </div>
+    </div>
+  </footer>
+<button class="back-to-top" id="backToTop" type="button"><i class="fa-solid fa-arrow-up"></i><span>TOP</span></button><script src="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/js/all.min.js"></script><script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.7/gsap.min.js"></script><script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.7/ScrollTrigger.min.js"></script><script src="../assets/js/index.js"></script>
+  <script>
+    /* 01 BANNER � headline mask-reveal on load, CTA chips fade in after */
+    (function(){
+      if (typeof gsap === "undefined") return;
+
+      var reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+      var lines = document.querySelectorAll("#pbTitle .pb-line > span");
+      var eyebrow = document.getElementById("pbEyebrow");
+      var sub = document.getElementById("pbSub");
+      var cta = document.getElementById("pbCta");
+
+      if (reduceMotion){
+        gsap.set([lines, eyebrow, sub, cta], { clearProps: "all" });
+        return;
+      }
+
+      gsap.set(lines, { yPercent: 115 });
+      gsap.set([eyebrow, sub], { opacity: 0, y: 16 });
+      gsap.set(cta, { opacity: 0, y: 10 });
+
+      var tl = gsap.timeline({ delay: 0.15 });
+
+      tl.to(eyebrow, { opacity: 1, y: 0, duration: 0.6, ease: "power2.out" })
+        .to(lines, { yPercent: 0, duration: 0.9, ease: "power4.out", stagger: 0.12 }, "-=0.35")
+        .to(sub, { opacity: 1, y: 0, duration: 0.6, ease: "power2.out" }, "-=0.45")
+        .to(cta, { opacity: 1, y: 0, duration: 0.55, ease: "power2.out" }, "-=0.3");
+    })();
+
+    /* 02 PROGRAM TRACKS � tab switcher (Business English / Presentation Skills).
+       Also listens for any [data-tab] link on the page (e.g. the banner CTAs) so
+       clicking "Presentation Skills" up top opens straight to that panel below. */
+    (function(){
+      var tabs = Array.prototype.slice.call(document.querySelectorAll("#pgTabs .pg-tab"));
+      var panels = Array.prototype.slice.call(document.querySelectorAll("#pgPanels .pg-panel"));
+      var indicator = document.getElementById("pgTabIndicator");
+      if (!tabs.length || !indicator) return;
+
+      function placeIndicator(tab){
+        indicator.style.width = tab.offsetWidth + "px";
+        indicator.style.transform = "translateX(" + tab.offsetLeft + "px)";
+      }
+
+      function activate(name){
+        var match = tabs.filter(function(t){ return t.dataset.tab === name; })[0];
+        if (!match) return;
+
+        tabs.forEach(function(t){
+          var on = t === match;
+          t.classList.toggle("is-active", on);
+          t.setAttribute("aria-selected", on ? "true" : "false");
+        });
+        panels.forEach(function(p){
+          p.classList.toggle("is-active", p.dataset.panel === name);
+        });
+        placeIndicator(match);
+      }
+
+      tabs.forEach(function(tab){
+        tab.addEventListener("click", function(){ activate(tab.dataset.tab); });
+      });
+
+      document.querySelectorAll("[data-tab]").forEach(function(el){
+        if (el.classList.contains("pg-tab")) return;
+        el.addEventListener("click", function(){ activate(el.dataset.tab); });
+      });
+
+      window.addEventListener("resize", function(){
+        var active = tabs.filter(function(t){ return t.classList.contains("is-active"); })[0];
+        if (active) placeIndicator(active);
+      });
+
+      var initial = tabs.filter(function(t){ return t.classList.contains("is-active"); })[0] || tabs[0];
+      /* wait a tick so fonts/layout have settled before measuring tab width */
+      window.requestAnimationFrame(function(){ placeIndicator(initial); });
+    })();
+
+    /* 03 PROGRAMME JOURNEY � draw-on-scroll flow diagram */
+    (function(){
+      if (typeof gsap === "undefined") return;
+      gsap.registerPlugin(ScrollTrigger);
+
+      var paths = Array.prototype.slice.call(document.querySelectorAll("#pgJourneyDiagram .pg-journey-path"));
+      var dots = Array.prototype.slice.call(document.querySelectorAll("#pgJourneyDiagram .pg-journey-dot"));
+      var nodes = Array.prototype.slice.call(document.querySelectorAll("#pgJourneyDiagram .pg-journey-node"));
+      var center = document.getElementById("pgJourneyCenter");
+      if (!paths.length) return;
+
+      paths.forEach(function(p){
+        var len = p.getTotalLength();
+        p.style.strokeDasharray = len;
+        p.style.strokeDashoffset = len;
+      });
+      gsap.set(dots, { opacity: 0, scale: 0 });
+      gsap.set(nodes, { opacity: 0, scale: 0.4, y: 16 });
+      gsap.set(center, { opacity: 0, y: 24 });
+
+      var outer = document.querySelector("#pgJourneyDiagram .pg-journey-path-outer");
+      var chain = paths.filter(function(p){ return p !== outer; });
+
+      var tl = gsap.timeline({
+        scrollTrigger: {
+          trigger: "#pg-journey",
+          start: "top 75%",
+          once: true
+        }
+      });
+
+      if (outer) tl.to(outer, { strokeDashoffset: 0, duration: 0.8, ease: "power2.inOut" }, 0);
+
+      nodes.forEach(function(node, i){
+        tl.to(node, { opacity: 1, scale: 1, y: 0, duration: 0.45, ease: "back.out(1.7)" }, i === 0 ? 0.1 : "-=0.28");
+        if (chain[i]) {
+          tl.to(chain[i], { strokeDashoffset: 0, duration: 0.4, ease: "power2.inOut" }, "-=0.2");
+        }
+        if (dots[i]) {
+          tl.to(dots[i], { opacity: 1, scale: 1, duration: 0.3, ease: "back.out(2)" }, "-=0.15");
+        }
+      });
+
+      tl.to(center, { opacity: 1, y: 0, duration: 0.6, ease: "power2.out" }, "-=0.1");
+    })();
+
+    /* 04 PROGRAMME OUTCOMES � staggered head reveal + directional bento grid assembly + count-up + accent shine */
+    (function(){
+      if (typeof gsap === "undefined") return;
+      gsap.registerPlugin(ScrollTrigger);
+
+      var head = document.getElementById("pgOutcomesHead");
+      var tiles = Array.prototype.slice.call(document.querySelectorAll("#pgOutcomesGrid .pg-tile"));
+      if (!head || !tiles.length) return;
+
+      var eyebrow = head.querySelector(".eyebrow");
+      var title = head.querySelector(".pg-outcomes-title");
+      var sub = head.querySelector(".pg-outcomes-sub");
+      var cta = head.querySelector(".pg-outcomes-cta");
+
+      gsap.set([eyebrow, title, sub], { opacity: 0, y: 22 });
+      gsap.set(cta, { opacity: 0, y: 16 });
+
+      /* left-column tiles assemble from the left, right-column from the right,
+         the two tall centre tiles rise from below */
+      var directions = { "1": -70, "2": -70, "3": -34, "4": -34, "5": 0, "6": 0, "7": 34, "8": 70 };
+      tiles.forEach(function(tile){
+        var dx = directions[tile.dataset.tile] || 0;
+        gsap.set(tile, {
+          opacity: 0,
+          x: dx,
+          y: 40,
+          scale: 0.9,
+          rotate: dx !== 0 ? dx / 16 : 0
+        });
+      });
+
+      var tl = gsap.timeline({
+        scrollTrigger: { trigger: "#pg-outcomes", start: "top 78%", once: true }
+      });
+
+      tl.to(eyebrow, { opacity: 1, y: 0, duration: 0.5, ease: "power2.out" })
+        .to(title,   { opacity: 1, y: 0, duration: 0.65, ease: "power2.out" }, "-=0.3")
+        .to(sub,     { opacity: 1, y: 0, duration: 0.55, ease: "power2.out" }, "-=0.35")
+        .to(cta,     { opacity: 1, y: 0, duration: 0.5, ease: "power2.out" }, "-=0.3")
+        .to(tiles, {
+          opacity: 1, x: 0, y: 0, scale: 1, rotate: 0,
+          duration: 0.75, ease: "back.out(1.5)", stagger: 0.09
+        }, "-=0.15");
+
+      var accent = document.querySelector(".pg-tile-accent");
+      if (accent) {
+        tl.fromTo(accent,
+          { backgroundPosition: "0% 0" },
+          { backgroundPosition: "100% 0", duration: 1.1, ease: "power1.inOut" },
+          "-=0.2"
+        );
+      }
+
+      document.querySelectorAll("#pgOutcomesGrid .pg-tile-stat-value").forEach(function(el){
+        var target = Number(el.dataset.countTo || 0);
+        var suffix = el.dataset.suffix || "";
+        var counter = { val: 0 };
+        ScrollTrigger.create({
+          trigger: el,
+          start: "top 85%",
+          once: true,
+          onEnter: function(){
+            gsap.to(counter, {
+              val: target,
+              duration: 1.4,
+              ease: "power2.out",
+              delay: 0.3,
+              onUpdate: function(){ el.textContent = Math.floor(counter.val) + suffix; },
+              onComplete: function(){ el.textContent = target + suffix; }
+            });
+          }
+        });
+      });
+    })();
+
+    /* 05 CUBE REVEAL � scroll-pinned: cube spins into view, then dismantles into
+       a left/content/right layout as the user keeps scrolling. */
+    (function(){
+      if (typeof gsap === "undefined") return;
+      gsap.registerPlugin(ScrollTrigger);
+
+      var reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+      var section = document.getElementById("pg-cube");
+      var cubeStage = document.getElementById("pgCubeStage");
+      var cube = document.getElementById("pgCube");
+      var leftPieces = Array.prototype.slice.call(document.querySelectorAll(".pg-cube-piece-left"));
+      var rightPieces = Array.prototype.slice.call(document.querySelectorAll(".pg-cube-piece-right"));
+      var content = document.getElementById("pgCubeContent");
+      if (!section || !cube || !content) return;
+
+      var contentChildren = Array.prototype.slice.call(content.children);
+
+      if (window.matchMedia("(max-width: 900px)").matches) {
+        gsap.set(cubeStage, { autoAlpha: 0 });
+        cubeStage.style.display = "none";
+        gsap.set(leftPieces.concat(rightPieces).concat(contentChildren), { clearProps: "all" });
+        return;
+      }
+
+      if (reduceMotion){
+        gsap.set(cubeStage, { autoAlpha: 0 });
+        cubeStage.style.display = "none";
+        gsap.set(leftPieces.concat(rightPieces).concat(contentChildren), { clearProps: "all" });
+        return;
+      }
+
+      gsap.set(cube, { rotationX: -18, rotationY: 24, scale: 0.6, transformOrigin: "50% 50%" });
+      gsap.set(leftPieces, { autoAlpha: 0, scale: 0.7, x: 140, rotate: -6 });
+      gsap.set(rightPieces, { autoAlpha: 0, scale: 0.7, x: -140, rotate: 6 });
+      gsap.set(contentChildren, { autoAlpha: 0, y: 26 });
+
+      var tl = gsap.timeline({
+        scrollTrigger: {
+          trigger: section,
+          start: "top top",
+          end: "+=200%",
+          scrub: 1,
+          pin: "#pgCubePin"
+        }
+      });
+
+      /* phase 1 � the cube spins into full view */
+      tl.to(cube, { rotationX: 360, rotationY: 540, scale: 1, duration: 1, ease: "none" }, 0);
+
+      /* phase 2 � it dismantles: fades out while pieces launch outward to the
+         left/right rails and the centre statement resolves */
+      tl.to(cube, { rotationX: 420, rotationY: 640, scale: 1.35, autoAlpha: 0, duration: 0.6, ease: "power2.in" }, 0.85)
+        .to(leftPieces, { autoAlpha: 1, scale: 1, x: 0, rotate: 0, duration: 0.7, stagger: 0.08, ease: "power3.out" }, 0.95)
+        .to(rightPieces, { autoAlpha: 1, scale: 1, x: 0, rotate: 0, duration: 0.7, stagger: 0.08, ease: "power3.out" }, 0.95)
+        .to(contentChildren, { autoAlpha: 1, y: 0, duration: 0.6, stagger: 0.07, ease: "power2.out" }, 1.05)
+        .set(cubeStage, { display: "none" }, 1.3);
+    })();
+
+    /* 06 ROI SNAPSHOT � interactive calculator. Slider drives all derived
+       metrics with simple illustrative formulas; values animate smoothly
+       on every change, and the panel reveals once on scroll-in. */
+    (function(){
+      var slider = document.getElementById("roiTeamSlider");
+      if (!slider) return;
+
+      var teamValueEl = document.getElementById("roiTeamValue");
+      var confidenceValueEl = document.getElementById("roiConfidenceValue");
+      var hoursValueEl = document.getElementById("roiHoursValue");
+      var coachesValueEl = document.getElementById("roiCoachesValue");
+      var weeksValueEl = document.getElementById("roiWeeksValue");
+      var ringFill = document.getElementById("roiRingFill");
+      var barToday = document.getElementById("roiBarToday");
+      var barTodayNum = document.getElementById("roiBarTodayNum");
+      var barLexora = document.getElementById("roiBarLexora");
+      var barLexoraNum = document.getElementById("roiBarLexoraNum");
+
+      var RING_CIRCUMFERENCE = 326.7;
+      var TODAY_BASELINE = 45;
+      var reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+      var current = { confidence: 0, hours: 0, coaches: 0, weeks: 0 };
+
+      function computeFor(n){
+        return {
+          confidence: Math.min(92, Math.round(58 + Math.sqrt(n) * 1.5)),
+          hours: Math.round(n * 1.8),
+          coaches: Math.max(1, Math.round(n / 25)),
+          weeks: Math.max(6, Math.min(16, 6 + Math.round(n / 60)))
+        };
+      }
+
+      function paint(n, target){
+        slider.style.setProperty("--pct", ((n - slider.min) / (slider.max - slider.min) * 100) + "%");
+        teamValueEl.textContent = n + " people";
+        slider.setAttribute("aria-valuetext", n + " people");
+
+        ringFill.style.strokeDashoffset = RING_CIRCUMFERENCE - (RING_CIRCUMFERENCE * target.confidence / 100);
+        confidenceValueEl.textContent = target.confidence + "%";
+        hoursValueEl.textContent = target.hours;
+        coachesValueEl.textContent = target.coaches;
+        weeksValueEl.textContent = target.weeks;
+
+        barToday.style.width = TODAY_BASELINE + "%";
+        barTodayNum.textContent = TODAY_BASELINE + "%";
+        barLexora.style.width = target.confidence + "%";
+        barLexoraNum.textContent = target.confidence + "%";
+      }
+
+      function animateTo(n){
+        var target = computeFor(n);
+
+        if (reduceMotion || typeof gsap === "undefined"){
+          paint(n, target);
+          current = target;
+          return;
+        }
+
+        slider.style.setProperty("--pct", ((n - slider.min) / (slider.max - slider.min) * 100) + "%");
+        teamValueEl.textContent = n + " people";
+        slider.setAttribute("aria-valuetext", n + " people");
+
+        gsap.to(current, {
+          confidence: target.confidence,
+          hours: target.hours,
+          coaches: target.coaches,
+          weeks: target.weeks,
+          duration: 0.6,
+          ease: "power2.out",
+          onUpdate: function(){
+            var c = Math.round(current.confidence);
+            var h = Math.round(current.hours);
+            var co = Math.round(current.coaches);
+            var w = Math.round(current.weeks);
+            ringFill.style.strokeDashoffset = RING_CIRCUMFERENCE - (RING_CIRCUMFERENCE * c / 100);
+            confidenceValueEl.textContent = c + "%";
+            hoursValueEl.textContent = h;
+            coachesValueEl.textContent = co;
+            weeksValueEl.textContent = w;
+            barToday.style.width = TODAY_BASELINE + "%";
+            barTodayNum.textContent = TODAY_BASELINE + "%";
+            barLexora.style.width = c + "%";
+            barLexoraNum.textContent = c + "%";
+          }
+        });
+      }
+
+      slider.addEventListener("input", function(){
+        animateTo(Number(slider.value));
+      });
+
+      /* initial paint at default slider value */
+      paint(Number(slider.value), computeFor(Number(slider.value)));
+
+      /* reveal the panel once when it scrolls into view */
+      if (typeof gsap !== "undefined" && !reduceMotion){
+        gsap.registerPlugin(ScrollTrigger);
+        var head = document.getElementById("pgRoiHead");
+        var panel = document.getElementById("pgRoiPanel");
+        if (head && panel){
+          gsap.set([head, panel], { opacity: 0, y: 26 });
+          gsap.to([head, panel], {
+            opacity: 1, y: 0, duration: 0.7, stagger: 0.15, ease: "power2.out",
+            scrollTrigger: { trigger: "#pg-roi", start: "top 78%", once: true }
+          });
+        }
+      }
+    })();
+  </script>
+</body></html>
+
+
+
+
